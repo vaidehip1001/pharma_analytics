@@ -1,0 +1,44 @@
+{
+  "MAE": 1180.34,
+  "MSE": 2034829.64,
+  "RMSE": 1426.47,
+  "R2": 0.3273,
+  "forecast": [
+    {
+      "year": 2025,
+      "month": 1,
+      "predicted_qty": 5680,
+      "predicted_revenue": 42600.0
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "predicted_qty": 5827,
+      "predicted_revenue": 43702.5
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "predicted_qty": 5697,
+      "predicted_revenue": 42727.5
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "predicted_qty": 5356,
+      "predicted_revenue": 40170.0
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "predicted_qty": 4928,
+      "predicted_revenue": 36960.0
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "predicted_qty": 4559,
+      "predicted_revenue": 34192.5
+    }
+  ]
+}

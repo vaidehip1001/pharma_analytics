@@ -1,0 +1,811 @@
+Sale_ID,Medicine_ID,Medicine_Name,Category,Region,Distributor,Supplier,Sales_Date,Month,Year,Quantity_Sold,Unit_Price,Revenue,Stock_Available,Reorder_Level,Expiry_Date
+SALE0326,MED009,Pantoprazole 40mg,Gastro,North,PharmaLink North,Sun Pharmaceutical,2025-02-04,2,2025,522,7.5,3912.62,157.0,102,2027-01-01
+SALE0076,MED002,Amoxicillin 250mg,Antibiotic,Central,Core Health Dist.,Sun Pharmaceutical,2024-08-24,8,2024,369,8.94,3299.25,413.0,134,2026-07-11
+SALE0571,MED015,Ranitidine 150mg,Gastro,South,Apex Pharma South,Alkem Laboratories,2021-09-06,9,2021,362,4.78,1731.76,433.0,63,2023-01-26
+SALE0037,MED001,Paracetamol 500mg,Analgesic,Central,Heartland Pharma,Dr. Reddy's Lab,2022-08-26,8,2022,151,2.5,376.8,430.0,109,2023-04-23
+SALE0474,MED012,Doxycycline 100mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2020-04-30,4,2020,273,10.94,2987.88,85.0,116,2021-07-23
+SALE0108,MED003,Metformin 500mg,Antidiabetic,West,Mumbai Med Dist.,Lupin Limited,2025-05-04,5,2025,396,5.17,2048.53,37.0,113,2026-02-03
+SALE0528,MED014,Montelukast 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2025-05-17,5,2025,356,14.98,5331.14,186.0,72,2027-02-18
+SALE0760,MED019,Vitamin D3 60K IU,Supplement,Central,Heartland Pharma,Cipla Ltd.,2021-02-25,2,2021,146,9.34,1363.76,581.0,91,2021-10-18
+SALE0246,MED007,Cetirizine 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2025-04-05,4,2025,309,4.06,1254.01,39.0,65,2026-06-21
+SALE0739,MED019,Vitamin D3 60K IU,Supplement,East,Eastern MedNet,Lupin Limited,2020-08-09,8,2020,351,8.98,3152.15,573.0,111,2021-03-10
+SALE0187,MED005,Omeprazole 20mg,Gastro,West,,Aurobindo Pharma,2024-10-12,10,2024,380,6.94,2638.88,474.0,63,2025-06-24
+SALE0411,MED011,Amlodipine 5mg,Cardiovascular,South,MedSupply South,Alkem Laboratories,2023-09-20,9,2023,242,5.86,1416.95,247.0,103,2025-08-22
+SALE0594,MED015,Ranitidine 150mg,Gastro,Central,Central MedStore,Lupin Limited,2020-07-15,7,2020,295,4.75,1402.61,69.0,96,2021-05-09
+SALE0289,MED008,Losartan 50mg,Cardiovascular,South,Apex Pharma South,Sun Pharmaceutical,2024-02-26,2,2024,446,9.13,4072.77,497.0,147,2024-12-27
+SALE0303,MED008,Losartan 50mg,Cardiovascular,East,EastCare Dist.,Aurobindo Pharma,2025-09-08,9,2025,328,9.49,3114.07,326.0,121,2027-07-06
+SALE0011,MED001,Paracetamol 500mg,ANALGESIC,South,SouthMed Traders,Sun Pharmaceutical,2025-12-27,12,2025,594,2.49,1479.4,296.0,62,2027-02-04
+SALE0224,MED006,Azithromycin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2021-02-27,2,2021,393,14.95,5875.96,196.0,82,2021-10-05
+SALE0747,MED019,Vitamin D3 60K IU,Supplement,West,Mumbai Med Dist.,Cipla Ltd.,2021-09-04,9,2021,345,8.71,3004.59,531.0,107,2022-07-18
+SALE0193,MED005,Omeprazole 20mg,Gastro,Central,Core Health Dist.,Dr. Reddy's Lab,2021-01-08,1,2021,155,6.53,1011.48,401.0,58,2021-11-17
+SALE0394,MED010,Ibuprofen 400mg,Analgesic,Central,Heartland Pharma,Cipla Ltd.,2021-06-26,6,2021,100,4.18,417.85,588.0,63,2023-05-31
+SALE0563,MED015,Ranitidine 150mg,Gastro,North,MedCare Pharma,Cipla Ltd.,2020-04-22,4,2020,219,4.76,1043.04,239.0,112,2021-06-02
+SALE0030,MED001,Paracetamol 500mg,Analgesic,West,WestPharma Corp.,Aurobindo Pharma,2020-05-08,5,2020,189,2.43,460.12,,148,2021-06-11
+SALE0449,MED012,Doxycycline 100mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2021-06-24,6,2021,318,11.62,3694.95,300.0,75,2022-03-26
+SALE0281,MED008,Losartan 50mg,Cardiovascular,North,MedCare Pharma,Cipla Ltd.,2022-07-12,7,2022,261,9.32,2431.89,310.0,140,2023-03-29
+SALE0666,MED017,Salbutamol Inhaler,Respiratory,West,Mumbai Med Dist.,Alkem Laboratories,2024-01-05,1,2024,390,23.15,9026.75,328.0,65,2024-09-29
+SALE0710,MED018,Ciprofloxacin 500mg,Antibiotic,West,WestPharma Corp.,Lupin Limited,2021-04-27,4,2021,264,14.01,3699.5,343.0,111,2022-12-16
+SALE0468,MED012,Doxycycline 100mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2023-06-23,6,2023,112,10.87,1217.17,179.0,58,2025-06-21
+SALE0123,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2021-10-03,10,2021,97,12.63,1225.58,501.0,88,2023-01-24
+SALE0218,MED006,Azithromycin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2025-07-16,7,2025,297,16.01,4753.61,479.0,82,2026-12-08
+SALE0498,MED013,Glimepiride 2mg,Antidiabetic,East,Bengal Pharma Hub,Dr. Reddy's Lab,2020-02-18,2,2020,177,8.81,1558.55,153.0,121,2021-03-06
+SALE0657,MED017,Salbutamol Inhaler,Respiratory,East,Eastern MedNet,Alkem Laboratories,2020-04-11,4,2020,369,22.22,8198.68,540.0,86,2022-01-07
+SALE0183,MED005,Omeprazole 20mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2022-09-01,9,2022,335,6.58,2203.79,73.0,119,2023-07-07
+SALE0089,MED003,Metformin 500mg,Antidiabetic,South,MedSupply South,Alkem Laboratories,2021-11-07,11,2021,475,5.45,2588.74,566.0,101,2022-06-02
+SALE0731,MED019,Vitamin D3 60K IU,Supplement,South,Apex Pharma South,Dr. Reddy's Lab,2024-08-16,8,2024,239,8.56,2045.54,289.0,137,2025-10-24
+SALE0259,MED007,Cetirizine 10mg,Antiallergic,East,Bengal Pharma Hub,Sun Pharmaceutical,2023-09-21,9,2023,182,3.85,700.43,429.0,55,2025-06-12
+SALE0319,MED008,Losartan 50mg,Cardiovascular,Central,Central MedStore,Sun Pharmaceutical,2020-07-26,7,2020,410,9.04,3708.4,258.0,85,2021-03-16
+SALE0200,MED005,Omeprazole 20mg,Gastro,Central,Core Health Dist.,Dr. Reddy's Lab,2023-12-08,12,2023,125,6.56,819.68,430.0,58,2024-08-15
+SALE0377,MED010,Ibuprofen 400mg,Analgesic,East,Eastern MedNet,Cipla Ltd.,2023-03-20,3,2023,108,4.28,462.57,460.0,118,2024-03-17
+SALE0668,MED017,Salbutamol Inhaler,Respiratory,West,Mumbai Med Dist.,Alkem Laboratories,2021-10-02,10,2021,331,23.06,7631.27,578.0,65,2023-01-27
+SALE0625,MED016,Clopidogrel 75mg,Cardiovascular,West,Mumbai Med Dist.,Alkem Laboratories,2025-11-08,11,2025,377,18.04,6801.65,188.0,87,2027-09-23
+SALE0096,MED003,Metformin 500mg,Antidiabetic,South,MedSupply South,Alkem Laboratories,2022-06-11,6,2022,291,5.34,1553.59,,101,2023-04-04
+SALE0428,MED011,Amlodipine 5mg,Cardiovascular,West,Sunset Healthcare,Sun Pharmaceutical,2025-06-28,6,2025,169,5.99,1011.79,481.0,90,2026-02-17
+SALE0236,MED006,Azithromycin 500mg,Antibiotic,Central,Central MedStore,Cipla Ltd.,2020-06-27,6,2020,234,15.94,3730.56,474.0,150,2021-10-11
+SALE0033,MED001,Paracetamol 500mg,Analgesic,Central,Heartland Pharma,Dr. Reddy's Lab,2020-08-09,8,2020,400,2.54,1014.62,82.0,109,2022-03-24
+SALE0271,MED007,Cetirizine 10mg,Antiallergic,West,Sunset Healthcare,Lupin Limited,2022-12-08,12,2022,627,3.88,2432.16,312.0,59,2024-10-20
+SALE0556,MED014,Montelukast 10mg,Antiallergic,Central,Heartland Pharma,Lupin Limited,2025-06-07,6,2025,392,14.51,5689.74,77.0,93,2027-05-15
+SALE0623,MED016,Clopidogrel 75mg,Cardiovascular,East,EastCare Dist.,Lupin Limited,2020-08-10,8,2020,206,18.58,3827.98,504.0,146,2022-02-13
+SALE0764,MED020,Aspirin 75mg,Cardiovascular,North,MedCare Pharma,Dr. Reddy's Lab,2025-03-28,3,2025,441,3.52,1550.99,158.0,117,2026-03-24
+SALE0307,MED008,Losartan 50mg,Cardiovascular,West,Sunset Healthcare,Alkem Laboratories,2022-09-19,9,2022,107,9.49,1015.05,215.0,130,2023-04-06
+SALE0133,MED004,Atorvastatin 10mg,Cardiovascular,South,MedSupply South,Dr. Reddy's Lab,2023-11-26,11,2023,346,12.61,4363.39,184.0,106,2025-04-26
+SALE0330,MED009,Pantoprazole 40mg,Gastro,South,SouthMed Traders,Aurobindo Pharma,2021-07-29,7,2021,255,7.31,1864.31,287.0,131,2023-02-21
+SALE0489,MED013,Glimepiride 2mg,Antidiabetic,South,SouthMed Traders,Alkem Laboratories,2020-11-02,11,2020,496,8.35,4139.31,153.0,100,2021-12-29
+SALE0342,MED009,Pantoprazole 40mg,Gastro,East,Bengal Pharma Hub,Aurobindo Pharma,2020-01-13,1,2020,554,7.18,3977.59,453.0,140,2021-06-28
+SALE0421,MED011,Amlodipine 5mg,Cardiovascular,East,EastCare Dist.,Cipla Ltd.,2020-01-19,1,2020,529,5.96,3155.37,84.0,55,2020-10-29
+SALE0189,MED005,Omeprazole 20mg,Gastro,West,Sunset Healthcare,Aurobindo Pharma,2024-04-09,4,2024,368,6.77,2490.82,460.0,63,2025-01-15
+SALE0138,MED004,Atorvastatin 10mg,Cardiovascular,East,Eastern MedNet,Cipla Ltd.,2023-03-25,3,2023,373,12.38,4618.13,49.0,129,2024-05-23
+SALE0029,MED001,Paracetamol 500mg,Analgesic,West,WestPharma Corp.,Aurobindo Pharma,2022-06-21,6,2022,68,2.53,172.23,254.0,148,2023-02-25
+SALE0176,MED005,Omeprazole 20mg,Gastro,South,SouthMed Traders,Dr. Reddy's Lab,2022-06-08,6,2022,255,6.62,1688.24,391.0,51,2023-03-16
+SALE0422,MED011,Amlodipine 5mg,Cardiovascular,East,EastCare Dist.,Cipla Ltd.,2022-02-04,2,2022,320,6.07,1943.71,288.0,55,2023-12-17
+SALE0057,MED002,Amoxicillin 250mg,Antibiotic,East,EastCare Dist.,Alkem Laboratories,2021-02-25,2,2021,374,9.09,3398.21,436.0,81,2022-01-29
+SALE0676,MED017,Salbutamol Inhaler,Respiratory,Central,Core Health Dist.,Cipla Ltd.,2020-10-12,10,2020,184,22.39,4119.57,333.0,74,2021-09-13
+SALE0006,MED001,Paracetamol 500mg,Analgesic,North,PharmaLink North,Lupin Limited,2024-04-05,4,2024,126,2.46,310.08,290.0,53,2024-11-15
+SALE0268,MED007,Cetirizine 10mg,Antiallergic,West,Sunset Healthcare,Lupin Limited,2021-09-20,9,2021,394,3.85,1516.77,474.0,59,2022-06-05
+SALE0179,MED005,Omeprazole 20mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2023-09-28,9,2023,241,7.0,1685.83,230.0,119,2024-06-04
+SALE0101,MED003,Metformin 500mg,Antidiabetic,East,EastCare Dist.,Cipla Ltd.,2020-02-21,2,2020,426,4.99,2127.82,390.0,63,2021-12-02
+SALE0520,MED013,Glimepiride 2mg,Antidiabetic,Central,Core Health Dist.,Alkem Laboratories,2023-07-23,7,2023,163,8.45,1377.69,385.0,95,2024-09-03
+SALE0125,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2022-08-14,8,2022,222,12.56,2787.23,222.0,88,2024-04-20
+SALE0118,MED003,Metformin 500mg,Antidiabetic,Central,Central MedStore,Alkem Laboratories,2020-09-24,9,2020,273,5.24,1430.53,74.0,111,2021-08-25
+SALE0190,MED005,Omeprazole 20mg,Gastro,West,Sunset Healthcare,Aurobindo Pharma,2021-04-13,4,2021,415,6.98,2897.9,240.0,63,2022-12-24
+SALE0282,MED008,Losartan 50mg,Cardiovascular,North,MedCare Pharma,Cipla Ltd.,2022-10-23,10,2022,210,9.35,1962.93,148.0,140,2024-02-25
+SALE0435,MED011,Amlodipine 5mg,Cardiovascular,Central,Core Health Dist.,Aurobindo Pharma,2020-05-12,5,2020,253,6.32,1599.2,109.0,64,2022-01-31
+SALE0429,MED011,Amlodipine 5mg,Cardiovascular,West,Sunset Healthcare,Sun Pharmaceutical,2024-01-10,1,2024,134,5.91,792.48,413.0,90,2025-12-07
+SALE0049,MED002,Amoxicillin 250mg,Antibiotic,South,,Alkem Laboratories,2020-02-02,2,2020,596,8.57,5110.38,126.0,117,2020-12-15
+SALE0384,MED010,Ibuprofen 400mg,Analgesic,East,Eastern MedNet,Cipla Ltd.,2023-01-15,1,2023,187,4.28,799.89,307.0,118,2023-08-16
+SALE0707,MED018,Ciprofloxacin 500mg,Antibiotic,West,WestPharma Corp.,Lupin Limited,2025-05-28,5,2025,399,13.92,5555.23,,111,2027-02-02
+SALE0704,MED018,Ciprofloxacin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2025-05-03,5,2025,365,14.32,5227.27,564.0,123,2027-03-29
+SALE0608,MED016,Clopidogrel 75mg,Cardiovascular,North,MedCare Pharma,Alkem Laboratories,2025-02-12,2,2025,325,19.26,6259.15,509.0,111,2026-10-16
+SALE0602,MED016,Clopidogrel 75mg,Cardiovascular,North,MedCare Pharma,Alkem Laboratories,2021-09-02,9,2021,146,18.1,2642.14,123.0,111,2022-11-18
+SALE0740,MED019,Vitamin D3 60K IU,Supplement,East,Eastern MedNet,Lupin Limited,2025-08-20,8,2025,225,9.17,2062.73,,111,2027-05-30
+SALE0113,MED003,Metformin 500mg,Antidiabetic,Central,Central MedStore,Alkem Laboratories,2023-02-06,2,2023,584,5.34,3115.82,309.0,111,2023-11-15
+SALE0486,MED013,Glimepiride 2mg,Antidiabetic,North,MedCare Pharma,Aurobindo Pharma,2022-04-20,4,2022,398,8.33,3316.39,81.0,55,2023-03-11
+SALE0270,MED007,Cetirizine 10mg,Antiallergic,West,Sunset Healthcare,Lupin Limited,2021-04-09,4,2021,111,3.9,432.86,416.0,59,2022-02-03
+SALE0131,MED004,Atorvastatin 10mg,Cardiovascular,South,MedSupply South,Dr. Reddy's Lab,2020-06-13,6,2020,432,12.36,5341.0,,106,2021-09-20
+SALE0094,MED003,Metformin 500mg,Antidiabetic,South,MedSupply South,Alkem Laboratories,2020-10-08,10,2020,590,4.96,2926.95,51.0,101,2021-12-15
+SALE0712,MED018,Ciprofloxacin 500mg,Antibiotic,West,WestPharma Corp.,Lupin Limited,2024-09-30,9,2024,331,13.49,4465.28,426.0,111,2025-10-23
+SALE0523,MED014,Montelukast 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2021-03-02,3,2021,303,15.06,4563.38,263.0,72,2022-08-19
+SALE0112,MED003,Metformin 500mg,Antidiabetic,West,Mumbai Med Dist.,Lupin Limited,2021-05-04,5,2021,413,5.34,2203.91,209.0,113,2022-05-15
+SALE0425,MED011,Amlodipine 5mg,Cardiovascular,West,Sunset Healthcare,Sun Pharmaceutical,2021-04-27,4,2021,184,5.91,1086.82,164.0,90,2023-03-31
+SALE0302,MED008,Losartan 50mg,Cardiovascular,East,EastCare Dist.,Aurobindo Pharma,2023-09-05,9,2023,344,9.2,3164.95,326.0,121,2025-02-10
+SALE0781,MED020,Aspirin 75mg,Cardiovascular,East,EastCare Dist.,Alkem Laboratories,2022-10-21,10,2022,333,3.37,1121.44,274.0,106,2024-05-17
+SALE0053,MED002,Amoxicillin 250mg,Antibiotic,South,MedSupply South,Alkem Laboratories,2023-02-07,2,2023,117,8.99,1051.51,288.0,117,2024-01-18
+SALE0146,MED004,Atorvastatin 10mg,Cardiovascular,West,Mumbai Med Dist.,Aurobindo Pharma,2022-02-11,2,2022,491,12.25,6017.15,440.0,111,2022-09-23
+SALE0165,MED005,Omeprazole 20mg,Gastro,North,PharmaLink North,Cipla Ltd.,2021-01-04,1,2021,303,6.74,2042.99,225.0,139,2021-11-15
+SALE0387,MED010,Ibuprofen 400mg,Analgesic,West,WestPharma Corp.,Cipla Ltd.,2024-04-21,4,2024,479,4.32,2070.24,100.0,52,2026-03-14
+SALE0287,MED008,Losartan 50mg,Cardiovascular,North,MedCare Pharma,Cipla Ltd.,2025-01-31,1,2025,191,8.98,1715.56,445.0,140,2026-12-07
+SALE0433,MED011,Amlodipine 5mg,Cardiovascular,Central,Core Health Dist.,Aurobindo Pharma,2021-04-12,4,2021,236,6.3,1486.14,395.0,64,2021-11-20
+SALE0341,MED009,Pantoprazole 40mg,Gastro,East,Bengal Pharma Hub,Aurobindo Pharma,2025-03-08,3,2025,498,7.67,3818.4,425.0,140,
+SALE0103,MED003,Metformin 500mg,Antidiabetic,East,EastCare Dist.,Cipla Ltd.,2025-03-19,3,2025,365,5.25,1915.55,350.0,63,2026-05-24
+SALE0791,MED020,Aspirin 75mg,Cardiovascular,West,,Cipla Ltd.,2022-03-01,3,2022,118,3.45,407.14,,111,2023-05-11
+SALE0188,MED005,Omeprazole 20mg,Gastro,West,Sunset Healthcare,Aurobindo Pharma,2020-11-26,11,2020,330,6.5,2146.54,301.0,63,2022-04-22
+SALE0005,MED001,Paracetamol 500mg,Analgesic,North,PharmaLink North,Lupin Limited,2023-02-12,2,2023,190,2.57,487.52,124.0,53,2023-11-13
+SALE0716,MED018,Ciprofloxacin 500mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2024-06-28,6,2024,244,13.96,3405.59,,150,2025-06-07
+SALE0756,MED019,Vitamin D3 60K IU,Supplement,Central,Heartland Pharma,Cipla Ltd.,2021-10-25,10,2021,245,8.84,2164.62,318.0,91,2023-01-21
+SALE0087,MED003,Metformin 500mg,Antidiabetic,North,MedCare Pharma,Alkem Laboratories,2020-01-25,1,2020,334,5.14,1717.69,449.0,110,2021-03-05
+SALE0115,MED003,Metformin 500mg,Antidiabetic,Central,Central MedStore,Alkem Laboratories,2021-06-02,6,2021,157,4.97,780.03,319.0,111,2022-04-07
+SALE0721,MED019,Vitamin D3 60K IU,Supplement,North,MedCare Pharma,Lupin Limited,2025-09-22,9,2025,353,9.1,3213.6,56.0,150,2027-03-24
+SALE0636,MED016,Clopidogrel 75mg,Cardiovascular,Central,Heartland Pharma,Aurobindo Pharma,2022-05-08,5,2022,386,19.25,7431.54,155.0,138,2023-05-05
+SALE0420,MED011,Amlodipine 5mg,Cardiovascular,East,EastCare Dist.,Cipla Ltd.,2020-04-29,4,2020,448,5.92,2650.08,459.0,55,2021-11-28
+SALE0401,MED011,Amlodipine 5mg,Cardiovascular,North,PharmaLink North,Dr. Reddy's Lab,2024-12-08,12,2024,368,6.3,2317.43,159.0,92,2026-04-09
+SALE0004,MED001,Paracetamol 500mg,Analgesic,North,PharmaLink North,Lupin Limited,2023-02-13,2,2023,136,2.41,328.43,452.0,53,2024-07-25
+SALE0557,MED014,Montelukast 10mg,Antiallergic,Central,Heartland Pharma,Lupin Limited,2021-10-13,10,2021,122,14.71,1794.62,158.0,93,2023-09-29
+SALE0703,MED018,Ciprofloxacin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2025-08-27,8,2025,370,13.32,4927.07,118.0,123,2026-08-23
+SALE0279,MED007,Cetirizine 10mg,Antiallergic,Central,Central MedStore,Alkem Laboratories,2021-06-09,6,2021,407,3.93,1601.23,152.0,90,2023-02-22
+SALE0613,MED016,Clopidogrel 75mg,Cardiovascular,South,MedSupply South,Sun Pharmaceutical,2023-07-11,7,2023,91,19.24,1750.5,598.0,64,2024-08-23
+SALE0284,MED008,Losartan 50mg,Cardiovascular,North,MedCare Pharma,Cipla Ltd.,2023-10-14,10,2023,316,9.64,3045.71,103.0,140,2024-05-27
+SALE0799,MED020,Aspirin 75mg,Cardiovascular,Central,Central MedStore,Aurobindo Pharma,2020-06-28,6,2020,115,3.34,383.63,129.0,73,2022-05-06
+SALE0415,MED011,Amlodipine 5mg,Cardiovascular,South,MedSupply South,Alkem Laboratories,2021-08-03,8,2021,218,6.07,1323.86,231.0,103,2023-07-17
+SALE0244,MED007,Cetirizine 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2020-11-30,11,2020,310,3.83,1187.08,121.0,65,2022-05-07
+SALE0334,MED009,Pantoprazole 40mg,Gastro,South,SouthMed Traders,Aurobindo Pharma,2023-04-23,4,2023,271,7.29,1975.41,156.0,131,2025-02-20
+SALE0510,MED013,Glimepiride 2mg,Antidiabetic,West,Mumbai Med Dist.,Aurobindo Pharma,2021-10-15,10,2021,135,8.18,1104.65,566.0,111,2022-06-09
+SALE0595,MED015,Ranitidine 150mg,Gastro,Central,Central MedStore,Lupin Limited,2024-09-03,9,2024,280,4.62,1294.09,505.0,96,2025-08-05
+SALE0177,MED005,Omeprazole 20mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2024-01-09,1,2024,163,6.59,1074.02,145.0,119,2025-10-15
+SALE0065,MED002,Amoxicillin 250mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2023-11-16,11,2023,632,8.69,5494.83,543.0,105,2024-09-09
+SALE0656,MED017,Salbutamol Inhaler,Respiratory,South,SouthMed Traders,Sun Pharmaceutical,2023-08-07,8,2023,292,23.5,6862.36,415.0,124,2024-10-22
+SALE0040,MED001,Paracetamol 500mg,Analgesic,Central,Heartland Pharma,Dr. Reddy's Lab,2021-09-26,9,2021,162,2.62,423.98,575.0,109,2022-05-26
+SALE0317,MED008,Losartan 50mg,Cardiovascular,Central,Central MedStore,Sun Pharmaceutical,2024-12-16,12,2024,549,9.28,5095.02,,85,2026-03-18
+SALE0522,MED014,Montelukast 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2024-05-22,5,2024,498,14.01,6978.28,345.0,72,2025-07-02
+SALE0066,MED002,Amoxicillin 250mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2024-04-26,4,2024,311,8.35,2597.27,466.0,105,2024-10-24
+SALE0322,MED009,Pantoprazole 40mg,Gastro,North,,Sun Pharmaceutical,2023-03-15,3,2023,354,7.7,2726.35,257.0,102,2025-03-11
+SALE0630,MED016,Clopidogrel 75mg,Cardiovascular,West,Mumbai Med Dist.,Alkem Laboratories,2025-12-12,12,2025,546,19.72,10768.61,514.0,87,2027-11-12
+SALE0003,MED001,Paracetamol 500mg,Analgesic,North,PharmaLink North,Lupin Limited,2022-03-25,3,2022,493,2.51,1238.04,245.0,53,2023-12-24
+SALE0408,MED011,Amlodipine 5mg,Cardiovascular,North,PharmaLink North,Dr. Reddy's Lab,2024-03-24,3,2024,134,6.16,825.41,430.0,92,2026-03-21
+SALE0694,MED018,Ciprofloxacin 500mg,Antibiotic,South,Apex Pharma South,Dr. Reddy's Lab,2022-05-16,5,2022,130,13.61,1769.28,141.0,108,2023-07-05
+SALE0318,MED008,Losartan 50mg,Cardiovascular,Central,Central MedStore,Sun Pharmaceutical,2023-01-17,1,2023,186,9.52,1771.47,265.0,85,2024-03-20
+SALE0644,MED017,Salbutamol Inhaler,Respiratory,North,PharmaLink North,Cipla Ltd.,2024-04-11,4,2024,259,23.15,5995.4,340.0,68,2024-12-02
+SALE0715,MED018,Ciprofloxacin 500mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2025-01-03,1,2025,701,13.33,9346.63,239.0,150,2026-12-04
+SALE0358,MED009,Pantoprazole 40mg,Gastro,Central,Core Health Dist.,Cipla Ltd.,2025-04-23,4,2025,228,7.35,1675.93,,79,2027-02-06
+SALE0216,MED006,Azithromycin 500mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2023-12-02,12,2023,426,16.1,6857.56,171.0,118,2025-01-26
+SALE0603,MED016,Clopidogrel 75mg,Cardiovascular,North,MedCare Pharma,Alkem Laboratories,2022-08-04,8,2022,338,18.51,6257.89,495.0,111,2023-03-23
+SALE0120,MED003,Metformin 500mg,Antidiabetic,Central,Central MedStore,Alkem Laboratories,2024-08-31,8,2024,361,5.26,1899.43,555.0,111,2026-03-23
+SALE0544,MED014,Montelukast 10mg,Antiallergic,East,EastCare Dist.,Alkem Laboratories,2021-05-31,5,2021,99,15.42,1526.36,465.0,119,2022-06-21
+SALE0031,MED001,Paracetamol 500mg,Analgesic,West,WestPharma Corp.,Aurobindo Pharma,2021-06-25,6,2021,441,2.52,1110.33,504.0,148,2022-08-27
+SALE0705,MED018,Ciprofloxacin 500mg,ANTIBIOTIC,West,WestPharma Corp.,Lupin Limited,2021-06-17,6,2021,331,13.11,4339.96,461.0,111,2023-06-01
+SALE0050,MED002,Amoxicillin 250mg,Antibiotic,South,MedSupply South,Alkem Laboratories,2022-12-19,12,2022,257,8.96,2303.26,179.0,117,
+SALE0499,MED013,Glimepiride 2mg,Antidiabetic,East,Bengal Pharma Hub,Dr. Reddy's Lab,2024-06-28,6,2024,249,8.77,2183.12,106.0,121,2025-09-16
+SALE0775,MED020,Aspirin 75mg,Cardiovascular,South,Apex Pharma South,Aurobindo Pharma,2023-01-19,1,2023,624,3.39,2115.81,,51,2023-12-20
+SALE0288,MED008,Losartan 50mg,CARDIOVASCULAR,North,MedCare Pharma,Cipla Ltd.,2025-03-17,3,2025,190,8.97,1704.04,346.0,140,
+SALE0248,MED007,Cetirizine 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2021-03-31,3,2021,454,3.82,1735.39,68.0,65,2022-05-29
+SALE0388,MED010,Ibuprofen 400mg,Analgesic,West,WestPharma Corp.,Cipla Ltd.,2023-11-17,11,2023,127,4.09,519.11,97.0,52,2025-04-28
+SALE0797,MED020,Aspirin 75mg,Cardiovascular,Central,Central MedStore,Aurobindo Pharma,2022-02-16,2,2022,473,3.59,1699.49,177.0,73,2023-05-31
+SALE0254,MED007,Cetirizine 10mg,Antiallergic,South,Apex Pharma South,Alkem Laboratories,2020-03-07,3,2020,314,3.84,1205.59,126.0,129,2021-08-09
+SALE0546,MED014,Montelukast 10mg,Antiallergic,West,Sunset Healthcare,Sun Pharmaceutical,2024-05-08,5,2024,312,14.44,4506.65,302.0,126,2026-04-20
+SALE0363,MED010,Ibuprofen 400mg,Analgesic,North,Northern Health Dist.,Lupin Limited,2022-05-05,5,2022,211,4.37,922.45,236.0,118,
+SALE0626,MED016,Clopidogrel 75mg,Cardiovascular,West,Mumbai Med Dist.,Alkem Laboratories,2021-07-29,7,2021,409,18.73,7659.92,280.0,87,2022-08-13
+SALE0779,MED020,Aspirin 75mg,Cardiovascular,East,EastCare Dist.,Alkem Laboratories,2020-05-09,5,2020,190,3.59,681.66,169.0,106,2021-01-01
+SALE0688,MED018,Ciprofloxacin 500mg,Antibiotic,North,PharmaLink North,Sun Pharmaceutical,2022-12-18,12,2022,361,14.03,5065.79,550.0,83,2024-06-19
+SALE0067,MED002,Amoxicillin 250mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2025-10-30,10,2025,403,9.14,3681.5,221.0,105,2027-05-05
+SALE0304,MED008,Losartan 50mg,Cardiovascular,East,EastCare Dist.,Aurobindo Pharma,2020-03-09,3,2020,268,8.94,2395.1,446.0,121,2021-07-17
+SALE0250,MED007,Cetirizine 10mg,Antiallergic,South,Apex Pharma South,Alkem Laboratories,2025-10-11,10,2025,353,3.76,1327.63,459.0,129,2026-04-10
+SALE0620,MED016,Clopidogrel 75mg,Cardiovascular,East,EastCare Dist.,Lupin Limited,2023-07-18,7,2023,152,19.36,2943.25,38.0,146,2024-04-28
+SALE0592,MED015,Ranitidine 150mg,Gastro,West,Mumbai Med Dist.,Lupin Limited,2022-07-24,7,2022,186,4.43,824.05,42.0,66,2024-06-19
+SALE0708,MED018,Ciprofloxacin 500mg,Antibiotic,West,WestPharma Corp.,Lupin Limited,2021-07-02,7,2021,182,13.43,2444.42,105.0,111,2022-10-15
+SALE0463,MED012,Doxycycline 100mg,Antibiotic,East,Eastern MedNet,Alkem Laboratories,2025-12-03,12,2025,177,11.69,2068.42,155.0,71,2027-07-02
+SALE0485,MED013,Glimepiride 2mg,Antidiabetic,North,MedCare Pharma,Aurobindo Pharma,2020-02-09,2,2020,260,8.53,2218.36,334.0,55,2020-11-21
+SALE0618,MED016,Clopidogrel 75mg,CARDIOVASCULAR,East,EastCare Dist.,Lupin Limited,2022-07-01,7,2022,322,18.72,6026.94,260.0,146,2023-03-18
+SALE0730,MED019,Vitamin D3 60K IU,Supplement,South,Apex Pharma South,Dr. Reddy's Lab,2024-04-16,4,2024,425,8.75,3718.05,255.0,137,2025-09-01
+SALE0757,MED019,Vitamin D3 60K IU,Supplement,Central,Heartland Pharma,Cipla Ltd.,2024-06-07,6,2024,219,9.25,2026.38,391.0,91,2026-05-21
+SALE0550,MED014,Montelukast 10mg,Antiallergic,West,Sunset Healthcare,Sun Pharmaceutical,2024-04-17,4,2024,389,14.86,5780.61,58.0,126,2025-04-08
+SALE0766,MED020,Aspirin 75mg,Cardiovascular,North,MedCare Pharma,Dr. Reddy's Lab,2025-12-26,12,2025,420,3.49,1467.3,252.0,117,2026-09-23
+SALE0589,MED015,Ranitidine 150mg,Gastro,West,Mumbai Med Dist.,Lupin Limited,2020-09-24,9,2020,101,4.5,454.88,552.0,66,2022-09-10
+SALE0366,MED010,Ibuprofen 400mg,Analgesic,North,Northern Health Dist.,Lupin Limited,2025-12-25,12,2025,570,4.1,2336.92,545.0,118,2027-11-14
+SALE0476,MED012,Doxycycline 100mg,Antibiotic,Central,,Aurobindo Pharma,2024-02-15,2,2024,194,10.76,2086.52,138.0,116,2025-04-03
+SALE0479,MED012,Doxycycline 100mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2022-07-08,7,2022,189,11.67,2204.83,347.0,116,2023-10-08
+SALE0596,MED015,Ranitidine 150mg,Gastro,Central,Central MedStore,Lupin Limited,2022-04-21,4,2022,439,4.37,1920.31,450.0,96,2023-01-29
+SALE0135,MED004,Atorvastatin 10mg,Cardiovascular,South,MedSupply South,Dr. Reddy's Lab,2025-02-05,2,2025,161,12.18,1961.12,433.0,106,2027-01-12
+SALE0492,MED013,Glimepiride 2mg,Antidiabetic,South,SouthMed Traders,Alkem Laboratories,2021-03-22,3,2021,150,8.36,1253.65,341.0,100,2022-11-08
+SALE0677,MED017,Salbutamol Inhaler,Respiratory,Central,Core Health Dist.,Cipla Ltd.,2024-02-01,2,2024,370,21.75,8049.14,340.0,74,2025-04-08
+SALE0491,MED013,Glimepiride 2mg,Antidiabetic,South,SouthMed Traders,Alkem Laboratories,2023-07-26,7,2023,240,8.04,1930.26,227.0,100,2024-06-09
+SALE0431,MED011,Amlodipine 5mg,Cardiovascular,West,Sunset Healthcare,Sun Pharmaceutical,2021-11-16,11,2021,174,6.28,1092.8,245.0,90,2023-03-10
+SALE0729,MED019,Vitamin D3 60K IU,Supplement,South,Apex Pharma South,Dr. Reddy's Lab,2025-03-02,3,2025,457,8.98,4105.58,284.0,137,2025-11-06
+SALE0509,MED013,Glimepiride 2mg,Antidiabetic,West,Mumbai Med Dist.,Aurobindo Pharma,2023-02-24,2,2023,173,8.38,1449.09,386.0,111,2024-04-17
+SALE0372,MED010,Ibuprofen 400mg,Analgesic,South,SouthMed Traders,Cipla Ltd.,2025-06-23,6,2025,181,4.22,763.4,80.0,120,2027-06-09
+SALE0462,MED012,Doxycycline 100mg,Antibiotic,East,Eastern MedNet,Alkem Laboratories,2020-08-11,8,2020,188,10.77,2024.06,531.0,71,2021-04-20
+SALE0110,MED003,Metformin 500mg,Antidiabetic,West,Mumbai Med Dist.,Lupin Limited,2025-12-14,12,2025,374,5.33,1992.63,358.0,113,2027-06-07
+SALE0018,MED001,Paracetamol 500mg,Analgesic,East,EastCare Dist.,Lupin Limited,2024-04-12,4,2024,436,2.51,1093.17,586.0,64,2024-10-20
+SALE0325,MED009,Pantoprazole 40mg,Gastro,North,PharmaLink North,Sun Pharmaceutical,2020-02-07,2,2020,310,7.21,2233.7,363.0,102,2021-05-23
+SALE0380,MED010,Ibuprofen 400mg,Analgesic,East,Eastern MedNet,Cipla Ltd.,2022-09-23,9,2022,365,4.28,1561.21,102.0,118,2023-04-23
+SALE0083,MED003,Metformin 500mg,Antidiabetic,North,MedCare Pharma,Alkem Laboratories,2023-01-17,1,2023,326,5.22,1702.01,161.0,110,2023-12-17
+SALE0213,MED006,Azithromycin 500mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2020-12-26,12,2020,514,15.2,7812.58,430.0,118,2022-12-12
+SALE0555,MED014,Montelukast 10mg,Antiallergic,Central,Heartland Pharma,Lupin Limited,2024-09-03,9,2024,389,14.24,5539.85,236.0,93,2026-04-22
+SALE0675,MED017,Salbutamol Inhaler,Respiratory,Central,Core Health Dist.,Cipla Ltd.,2023-09-17,9,2023,216,22.85,4935.56,122.0,74,2024-12-31
+SALE0264,MED007,Cetirizine 10mg,Antiallergic,East,Bengal Pharma Hub,Sun Pharmaceutical,2025-01-05,1,2025,171,4.06,694.35,465.0,55,2026-04-11
+SALE0149,MED004,Atorvastatin 10mg,Cardiovascular,West,Mumbai Med Dist.,Aurobindo Pharma,2024-12-08,12,2024,213,12.35,2629.82,167.0,111,2026-07-30
+SALE0722,MED019,Vitamin D3 60K IU,Supplement,North,MedCare Pharma,Lupin Limited,2022-09-06,9,2022,313,8.69,2720.5,302.0,150,2024-04-17
+SALE0242,MED007,Cetirizine 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2024-11-26,11,2024,206,3.79,781.07,481.0,65,2026-05-17
+SALE0777,MED020,Aspirin 75mg,Cardiovascular,East,EastCare Dist.,Alkem Laboratories,2020-02-03,2,2020,219,3.33,729.3,242.0,106,2021-07-17
+SALE0482,MED013,Glimepiride 2mg,Antidiabetic,North,MedCare Pharma,Aurobindo Pharma,2020-12-19,12,2020,526,8.29,4360.48,318.0,55,2022-04-24
+SALE0320,MED008,Losartan 50mg,Cardiovascular,Central,Central MedStore,Sun Pharmaceutical,2021-02-14,2,2021,347,9.27,3218.19,160.0,85,2021-08-18
+SALE0153,MED004,Atorvastatin 10mg,Cardiovascular,Central,Core Health Dist.,Lupin Limited,2021-02-07,2,2021,618,12.86,7948.71,474.0,105,2022-01-23
+SALE0180,MED005,Omeprazole 20mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2022-04-28,4,2022,319,7.05,2249.39,356.0,119,
+SALE0501,MED013,Glimepiride 2mg,Antidiabetic,East,Bengal Pharma Hub,Dr. Reddy's Lab,2021-01-11,1,2021,296,8.77,2596.37,71.0,121,2021-12-29
+SALE0170,MED005,Omeprazole 20mg,Gastro,South,SouthMed Traders,Dr. Reddy's Lab,2024-03-01,3,2024,165,6.78,1118.8,594.0,51,2025-07-29
+SALE0508,MED013,Glimepiride 2mg,Antidiabetic,West,Mumbai Med Dist.,Aurobindo Pharma,2023-08-10,8,2023,230,8.0,1840.44,244.0,111,2024-03-07
+SALE0448,MED012,Doxycycline 100mg,Antibiotic,North,MedCare Pharma,Sun Pharmaceutical,2025-02-25,2,2025,110,11.6,1276.06,471.0,141,2026-12-04
+SALE0173,MED005,Omeprazole 20mg,Gastro,South,SouthMed Traders,Dr. Reddy's Lab,2021-02-02,2,2021,304,6.55,1991.88,484.0,51,2022-08-15
+SALE0771,MED020,Aspirin 75mg,Cardiovascular,South,,Aurobindo Pharma,2024-06-04,6,2024,157,3.58,562.53,419.0,51,2025-12-23
+SALE0749,MED019,Vitamin D3 60K IU,Supplement,West,Mumbai Med Dist.,Cipla Ltd.,2020-07-14,7,2020,203,8.7,1765.49,240.0,107,2021-09-27
+SALE0738,MED019,Vitamin D3 60K IU,Supplement,East,Eastern MedNet,Lupin Limited,2022-01-19,1,2022,744,8.8,6548.87,247.0,111,2022-11-26
+SALE0315,MED008,Losartan 50mg,Cardiovascular,Central,,Sun Pharmaceutical,2021-05-14,5,2021,357,9.19,3280.16,424.0,85,2022-10-29
+SALE0776,MED020,Aspirin 75mg,Cardiovascular,South,Apex Pharma South,Aurobindo Pharma,2020-07-22,7,2020,241,3.67,883.34,308.0,51,2021-10-20
+SALE0277,MED007,Cetirizine 10mg,Antiallergic,Central,Central MedStore,Alkem Laboratories,2025-11-23,11,2025,412,4.03,1658.75,95.0,90,2026-09-27
+SALE0616,MED016,Clopidogrel 75mg,Cardiovascular,South,MedSupply South,Sun Pharmaceutical,2020-08-11,8,2020,94,18.25,1715.65,500.0,64,2022-06-29
+SALE0274,MED007,Cetirizine 10mg,Antiallergic,Central,Central MedStore,Alkem Laboratories,2021-12-14,12,2021,400,3.75,1500.93,225.0,90,2022-11-01
+SALE0496,MED013,Glimepiride 2mg,Antidiabetic,South,SouthMed Traders,Alkem Laboratories,2025-10-04,10,2025,133,8.2,1090.41,198.0,100,
+SALE0558,MED014,Montelukast 10mg,Antiallergic,Central,Heartland Pharma,Lupin Limited,2020-04-28,4,2020,148,15.19,2248.03,79.0,93,2021-07-07
+SALE0507,MED013,Glimepiride 2mg,Antidiabetic,West,Mumbai Med Dist.,Aurobindo Pharma,2024-01-10,1,2024,456,8.39,3824.53,599.0,111,2025-12-04
+SALE0533,MED014,Montelukast 10mg,Antiallergic,South,SouthMed Traders,Lupin Limited,2022-12-22,12,2022,559,14.31,8001.64,70.0,87,2024-07-26
+SALE0667,MED017,Salbutamol Inhaler,Respiratory,West,Mumbai Med Dist.,Alkem Laboratories,2023-02-27,2,2023,689,22.23,15318.66,51.0,65,2024-12-23
+SALE0502,MED013,Glimepiride 2mg,Antidiabetic,East,Bengal Pharma Hub,Dr. Reddy's Lab,2024-11-09,11,2024,540,8.0,4322.57,456.0,121,2025-10-31
+SALE0090,MED003,Metformin 500mg,Antidiabetic,South,MedSupply South,Alkem Laboratories,2024-06-01,6,2024,330,4.95,1634.85,458.0,101,2025-04-15
+SALE0168,MED005,Omeprazole 20mg,Gastro,North,PharmaLink North,Cipla Ltd.,2020-11-04,11,2020,227,6.61,1501.25,426.0,139,2022-05-12
+SALE0561,MED015,Ranitidine 150mg,Gastro,North,MedCare Pharma,Cipla Ltd.,2025-01-01,1,2025,292,4.59,1339.79,584.0,112,2026-06-23
+SALE0038,MED001,Paracetamol 500mg,Analgesic,Central,Heartland Pharma,Dr. Reddy's Lab,2021-11-05,11,2021,282,2.47,697.27,485.0,109,2023-02-20
+SALE0048,MED002,Amoxicillin 250mg,Antibiotic,North,PharmaLink North,Cipla Ltd.,2022-09-27,9,2022,237,8.7,2060.93,576.0,57,2024-01-29
+SALE0728,MED019,Vitamin D3 60K IU,Supplement,North,MedCare Pharma,Lupin Limited,2022-10-21,10,2022,444,8.89,3946.88,515.0,150,2023-12-24
+SALE0054,MED002,Amoxicillin 250mg,Antibiotic,South,MedSupply South,Alkem Laboratories,2024-12-14,12,2024,578,8.8,5088.3,134.0,117,2025-08-28
+SALE0301,MED008,Losartan 50mg,Cardiovascular,East,EastCare Dist.,Aurobindo Pharma,2025-04-24,4,2025,322,9.4,3026.42,547.0,121,2026-03-13
+SALE0371,MED010,Ibuprofen 400mg,Analgesic,South,SouthMed Traders,Cipla Ltd.,2025-07-02,7,2025,232,4.32,1003.14,193.0,120,2026-05-21
+SALE0143,MED004,Atorvastatin 10mg,Cardiovascular,East,Eastern MedNet,Cipla Ltd.,2020-10-12,10,2020,267,12.84,3428.14,368.0,129,2022-09-11
+SALE0349,MED009,Pantoprazole 40mg,Gastro,West,Mumbai Med Dist.,Dr. Reddy's Lab,2023-02-03,2,2023,276,7.67,2116.58,135.0,98,2023-09-03
+SALE0554,MED014,Montelukast 10mg,Antiallergic,Central,Heartland Pharma,Lupin Limited,2021-07-04,7,2021,240,14.62,3507.93,348.0,93,2022-10-02
+SALE0072,MED002,Amoxicillin 250mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2023-08-12,8,2023,280,8.9,2493.03,543.0,105,2025-06-06
+SALE0734,MED019,Vitamin D3 60K IU,Supplement,South,Apex Pharma South,Dr. Reddy's Lab,2022-02-17,2,2022,466,8.76,4082.8,267.0,137,2023-05-14
+SALE0711,MED018,Ciprofloxacin 500mg,Antibiotic,West,WestPharma Corp.,Lupin Limited,2024-01-23,1,2024,172,14.01,2409.58,279.0,111,2025-04-14
+SALE0782,MED020,Aspirin 75mg,Cardiovascular,East,EastCare Dist.,Alkem Laboratories,2024-12-19,12,2024,346,3.34,1154.51,491.0,106,2025-09-21
+SALE0576,MED015,Ranitidine 150mg,Gastro,South,Apex Pharma South,Alkem Laboratories,2021-02-03,2,2021,348,4.49,1562.16,592.0,63,2022-02-05
+SALE0400,MED010,Ibuprofen 400mg,Analgesic,Central,Heartland Pharma,Cipla Ltd.,2022-03-11,3,2022,281,4.12,1157.15,425.0,63,2023-08-13
+SALE0635,MED016,Clopidogrel 75mg,Cardiovascular,Central,,Aurobindo Pharma,2023-07-09,7,2023,406,19.0,7714.52,242.0,138,2024-07-28
+SALE0331,MED009,Pantoprazole 40mg,Gastro,South,SouthMed Traders,Aurobindo Pharma,2022-08-22,8,2022,307,7.84,2407.04,329.0,131,2023-03-01
+SALE0744,MED019,Vitamin D3 60K IU,Supplement,East,Eastern MedNet,Lupin Limited,2022-01-23,1,2022,447,8.93,3990.45,401.0,111,2023-07-30
+SALE0364,MED010,Ibuprofen 400mg,Analgesic,North,Northern Health Dist.,Lupin Limited,2021-04-25,4,2021,520,4.19,2179.4,268.0,118,2022-05-19
+SALE0465,MED012,Doxycycline 100mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2020-02-26,2,2020,248,11.67,2894.98,427.0,58,2022-01-24
+SALE0122,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2022-05-14,5,2022,212,11.97,2538.65,197.0,88,2023-01-25
+SALE0628,MED016,Clopidogrel 75mg,Cardiovascular,West,Mumbai Med Dist.,Alkem Laboratories,2023-10-16,10,2023,170,18.04,3067.29,146.0,87,2025-07-18
+SALE0360,MED009,Pantoprazole 40mg,Gastro,Central,,Cipla Ltd.,2024-05-09,5,2024,171,7.37,1260.73,100.0,79,2026-02-08
+SALE0339,MED009,Pantoprazole 40mg,Gastro,East,Bengal Pharma Hub,Aurobindo Pharma,2021-04-21,4,2021,355,7.56,2684.64,113.0,140,2023-03-24
+SALE0755,MED019,Vitamin D3 60K IU,Supplement,Central,Heartland Pharma,Cipla Ltd.,2024-09-23,9,2024,397,8.91,3538.98,93.0,91,2025-06-11
+SALE0355,MED009,Pantoprazole 40mg,Gastro,Central,Core Health Dist.,Cipla Ltd.,2023-02-01,2,2023,160,7.57,1211.0,,79,2024-10-10
+SALE0414,MED011,Amlodipine 5mg,Cardiovascular,South,MedSupply South,Alkem Laboratories,2023-11-13,11,2023,133,5.98,794.7,107.0,103,2024-09-06
+SALE0467,MED012,Doxycycline 100mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2020-12-03,12,2020,606,11.33,6865.96,,58,2021-08-25
+SALE0260,MED007,Cetirizine 10mg,Antiallergic,East,Bengal Pharma Hub,Sun Pharmaceutical,2024-05-02,5,2024,276,3.9,1075.99,529.0,55,2025-11-09
+SALE0207,MED006,Azithromycin 500mg,Antibiotic,North,MedCare Pharma,Alkem Laboratories,2020-02-01,2,2020,225,15.15,3408.64,160.0,131,2021-04-17
+SALE0140,MED004,Atorvastatin 10mg,Cardiovascular,East,Eastern MedNet,Cipla Ltd.,2021-04-09,4,2021,356,12.58,4479.6,177.0,129,2023-02-28
+SALE0128,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2021-05-24,5,2021,309,12.65,3908.13,298.0,88,2023-04-16
+SALE0354,MED009,Pantoprazole 40mg,Gastro,Central,Core Health Dist.,Cipla Ltd.,2023-05-21,5,2023,175,7.52,1315.29,443.0,79,2024-09-19
+SALE0754,MED019,Vitamin D3 60K IU,Supplement,Central,Heartland Pharma,Cipla Ltd.,2023-03-19,3,2023,354,8.68,3072.85,191.0,91,2024-08-25
+SALE0356,MED009,Pantoprazole 40mg,Gastro,Central,Core Health Dist.,Cipla Ltd.,2025-07-23,7,2025,117,7.83,916.25,410.0,79,2027-07-10
+SALE0697,MED018,Ciprofloxacin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2021-10-21,10,2021,176,13.16,2316.88,170.0,123,2022-06-15
+SALE0130,MED004,Atorvastatin 10mg,Cardiovascular,South,MedSupply South,Dr. Reddy's Lab,2020-04-15,4,2020,117,12.62,1476.09,41.0,106,2021-07-14
+SALE0002,MED001,Paracetamol 500mg,Analgesic,North,PharmaLink North,Lupin Limited,2024-09-24,9,2024,84,2.43,204.09,537.0,53,2025-04-19
+SALE0612,MED016,Clopidogrel 75mg,Cardiovascular,South,MedSupply South,Sun Pharmaceutical,2025-06-22,6,2025,145,18.79,2724.25,84.0,64,2026-09-12
+SALE0706,MED018,Ciprofloxacin 500mg,Antibiotic,West,WestPharma Corp.,Lupin Limited,2024-09-19,9,2024,299,14.07,4207.75,459.0,111,2025-11-07
+SALE0648,MED017,Salbutamol Inhaler,Respiratory,North,PharmaLink North,Cipla Ltd.,2025-10-05,10,2025,153,22.34,3417.89,589.0,68,2026-12-29
+SALE0525,MED014,Montelukast 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2020-02-16,2,2020,249,14.98,3731.01,378.0,72,2021-05-03
+SALE0148,MED004,Atorvastatin 10mg,Cardiovascular,West,Mumbai Med Dist.,Aurobindo Pharma,2021-09-15,9,2021,376,11.94,4488.14,359.0,111,2022-06-24
+SALE0229,MED006,Azithromycin 500mg,Antibiotic,West,WestPharma Corp.,Alkem Laboratories,2024-05-24,5,2024,146,16.28,2377.36,337.0,106,2025-12-10
+SALE0622,MED016,Clopidogrel 75mg,Cardiovascular,East,EastCare Dist.,Lupin Limited,2025-09-13,9,2025,307,19.22,5901.79,369.0,146,2027-03-19
+SALE0158,MED004,Atorvastatin 10mg,Cardiovascular,Central,Core Health Dist.,Lupin Limited,2025-03-20,3,2025,264,11.98,3161.63,472.0,105,2026-09-04
+SALE0637,MED016,Clopidogrel 75mg,Cardiovascular,Central,Heartland Pharma,Aurobindo Pharma,2025-08-25,8,2025,345,18.56,6404.68,138.0,138,2027-02-16
+SALE0027,MED001,Paracetamol 500mg,Analgesic,West,WestPharma Corp.,Aurobindo Pharma,2023-06-30,6,2023,291,2.54,738.4,468.0,148,2025-06-08
+SALE0792,MED020,Aspirin 75mg,Cardiovascular,West,WestPharma Corp.,Cipla Ltd.,2020-06-10,6,2020,301,3.52,1059.72,575.0,111,2022-04-22
+SALE0598,MED015,Ranitidine 150mg,Gastro,Central,Central MedStore,Lupin Limited,2025-09-26,9,2025,441,4.5,1984.52,128.0,96,2027-08-16
+SALE0670,MED017,Salbutamol Inhaler,Respiratory,West,Mumbai Med Dist.,Alkem Laboratories,2021-08-02,8,2021,113,22.66,2560.99,423.0,65,2023-08-02
+SALE0077,MED002,Amoxicillin 250mg,Antibiotic,Central,Core Health Dist.,Sun Pharmaceutical,2024-06-24,6,2024,153,8.91,1363.87,,134,2026-03-01
+SALE0172,MED005,Omeprazole 20mg,Gastro,South,SouthMed Traders,Dr. Reddy's Lab,2021-04-22,4,2021,125,6.49,810.66,524.0,51,2022-02-14
+SALE0690,MED018,Ciprofloxacin 500mg,Antibiotic,South,Apex Pharma South,Dr. Reddy's Lab,2022-12-14,12,2022,564,13.35,7529.35,407.0,108,2024-06-20
+SALE0633,MED016,Clopidogrel 75mg,Cardiovascular,Central,Heartland Pharma,Aurobindo Pharma,2022-10-13,10,2022,230,18.6,4278.69,321.0,138,2024-07-17
+SALE0350,MED009,Pantoprazole 40mg,Gastro,West,Mumbai Med Dist.,Dr. Reddy's Lab,2024-09-13,9,2024,412,7.79,3208.58,36.0,98,2025-11-13
+SALE0194,MED005,Omeprazole 20mg,Gastro,Central,Core Health Dist.,Dr. Reddy's Lab,2020-09-02,9,2020,425,6.84,2907.83,145.0,58,2022-04-25
+SALE0785,MED020,Aspirin 75mg,Cardiovascular,West,WestPharma Corp.,Cipla Ltd.,2023-05-08,5,2023,161,3.34,538.26,243.0,111,2024-02-27
+SALE0541,MED014,Montelukast 10mg,Antiallergic,East,EastCare Dist.,Alkem Laboratories,2025-04-28,4,2025,407,14.67,5968.7,100.0,119,2026-12-03
+SALE0197,MED005,Omeprazole 20mg,Gastro,Central,Core Health Dist.,Dr. Reddy's Lab,2022-07-07,7,2022,116,6.84,793.24,137.0,58,2023-10-15
+SALE0651,MED017,Salbutamol Inhaler,Respiratory,South,SouthMed Traders,Sun Pharmaceutical,2024-01-06,1,2024,198,22.09,4373.86,245.0,124,2025-01-08
+SALE0044,MED002,Amoxicillin 250mg,Antibiotic,North,PharmaLink North,Cipla Ltd.,2024-09-13,9,2024,405,8.77,3551.82,287.0,57,2025-10-07
+SALE0186,MED005,Omeprazole 20mg,Gastro,West,Sunset Healthcare,Aurobindo Pharma,2025-02-19,2,2025,610,6.5,3965.83,510.0,63,2026-10-03
+SALE0299,MED008,Losartan 50mg,Cardiovascular,East,EastCare Dist.,Aurobindo Pharma,2024-03-08,3,2024,279,9.18,2559.83,167.0,121,2025-03-26
+SALE0059,MED002,Amoxicillin 250mg,Antibiotic,East,EastCare Dist.,Alkem Laboratories,2022-01-04,1,2022,725,9.0,6522.89,441.0,81,
+SALE0732,MED019,Vitamin D3 60K IU,Supplement,South,Apex Pharma South,Dr. Reddy's Lab,2023-03-22,3,2023,141,9.22,1300.57,370.0,137,2023-12-04
+SALE0064,MED002,Amoxicillin 250mg,Antibiotic,East,EastCare Dist.,Alkem Laboratories,2020-04-23,4,2020,164,8.54,1400.73,291.0,81,2020-11-28
+SALE0753,MED019,Vitamin D3 60K IU,Supplement,Central,Heartland Pharma,Cipla Ltd.,2025-09-21,9,2025,348,8.95,3115.38,100.0,91,2027-04-14
+SALE0645,MED017,Salbutamol Inhaler,Respiratory,North,PharmaLink North,Cipla Ltd.,2020-02-23,2,2020,518,22.77,11795.51,473.0,68,2021-04-08
+SALE0129,MED004,Atorvastatin 10mg,Cardiovascular,South,MedSupply South,Dr. Reddy's Lab,2020-11-25,11,2020,397,12.32,4889.34,350.0,106,2022-02-04
+SALE0309,MED008,Losartan 50mg,Cardiovascular,West,Sunset Healthcare,Alkem Laboratories,2025-08-17,8,2025,440,9.27,4080.38,83.0,130,2026-07-04
+SALE0296,MED008,Losartan 50mg,Cardiovascular,South,Apex Pharma South,Sun Pharmaceutical,2022-12-19,12,2022,625,9.21,5756.27,66.0,147,2024-07-31
+SALE0569,MED015,Ranitidine 150mg,Gastro,South,Apex Pharma South,Alkem Laboratories,2025-05-27,5,2025,104,4.5,467.71,352.0,63,2026-09-02
+SALE0646,MED017,Salbutamol Inhaler,Respiratory,North,PharmaLink North,Cipla Ltd.,2024-02-15,2,2024,603,23.04,13891.02,221.0,68,2025-02-27
+SALE0588,MED015,Ranitidine 150mg,Gastro,West,Mumbai Med Dist.,Lupin Limited,2023-11-11,11,2023,264,4.55,1200.26,333.0,66,2024-10-27
+SALE0013,MED001,Paracetamol 500mg,Analgesic,South,SouthMed Traders,Sun Pharmaceutical,2024-07-01,7,2024,156,2.6,406.11,600.0,62,2025-11-15
+SALE0231,MED006,Azithromycin 500mg,Antibiotic,West,WestPharma Corp.,Alkem Laboratories,2024-09-30,9,2024,306,15.39,4708.01,204.0,106,2025-11-03
+SALE0166,MED005,Omeprazole 20mg,Gastro,North,PharmaLink North,Cipla Ltd.,2024-02-07,2,2024,445,6.65,2957.17,188.0,139,2025-04-25
+SALE0368,MED010,Ibuprofen 400mg,Analgesic,North,Northern Health Dist.,Lupin Limited,2024-02-27,2,2024,301,4.23,1272.1,246.0,118,2025-01-21
+SALE0742,MED019,Vitamin D3 60K IU,Supplement,East,Eastern MedNet,Lupin Limited,2022-05-13,5,2022,257,8.84,2272.62,285.0,111,
+SALE0439,MED011,Amlodipine 5mg,Cardiovascular,Central,Core Health Dist.,Aurobindo Pharma,2023-03-31,3,2023,356,6.32,2249.35,117.0,64,2024-02-12
+SALE0280,MED007,Cetirizine 10mg,Antiallergic,Central,Central MedStore,Alkem Laboratories,2025-08-21,8,2025,123,3.91,480.57,331.0,90,2026-08-04
+SALE0526,MED014,Montelukast 10mg,ANTIALLERGIC,North,PharmaLink North,Aurobindo Pharma,2021-03-18,3,2021,374,14.53,5435.09,449.0,72,2022-03-03
+SALE0717,MED018,Ciprofloxacin 500mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2024-05-12,5,2024,289,13.24,3825.12,168.0,150,2026-03-05
+SALE0652,MED017,Salbutamol Inhaler,Respiratory,South,SouthMed Traders,Sun Pharmaceutical,2025-11-02,11,2025,179,21.73,3890.31,576.0,124,2027-11-01
+SALE0494,MED013,Glimepiride 2mg,Antidiabetic,South,SouthMed Traders,Alkem Laboratories,2025-03-12,3,2025,268,8.06,2159.0,331.0,100,2025-10-19
+SALE0047,MED002,Amoxicillin 250mg,Antibiotic,North,PharmaLink North,Cipla Ltd.,2020-10-27,10,2020,331,8.54,2828.25,377.0,57,2021-07-04
+SALE0338,MED009,Pantoprazole 40mg,Gastro,East,Bengal Pharma Hub,Aurobindo Pharma,2022-04-08,4,2022,358,7.25,2594.93,552.0,140,2023-12-31
+SALE0238,MED006,Azithromycin 500mg,Antibiotic,Central,Central MedStore,Cipla Ltd.,2024-02-15,2,2024,632,16.36,10336.82,492.0,150,2025-05-28
+SALE0769,MED020,Aspirin 75mg,Cardiovascular,South,Apex Pharma South,Aurobindo Pharma,2025-07-07,7,2025,385,3.33,1281.36,460.0,51,2026-10-29
+SALE0328,MED009,Pantoprazole 40mg,Gastro,North,,Sun Pharmaceutical,2022-11-19,11,2022,490,7.68,3761.96,322.0,102,2023-12-01
+SALE0028,MED001,Paracetamol 500mg,Analgesic,West,WestPharma Corp.,Aurobindo Pharma,2025-01-23,1,2025,188,2.39,449.51,41.0,148,2026-03-14
+SALE0347,MED009,Pantoprazole 40mg,Gastro,West,Mumbai Med Dist.,Dr. Reddy's Lab,2022-07-01,7,2022,89,7.86,699.44,494.0,98,2024-03-06
+SALE0151,MED004,Atorvastatin 10mg,Cardiovascular,West,Mumbai Med Dist.,Aurobindo Pharma,2020-11-24,11,2020,366,12.85,4701.48,409.0,111,2022-04-12
+SALE0552,MED014,Montelukast 10mg,Antiallergic,West,Sunset Healthcare,Sun Pharmaceutical,2024-06-09,6,2024,231,14.04,3242.65,506.0,126,2025-09-07
+SALE0086,MED003,Metformin 500mg,Antidiabetic,North,MedCare Pharma,Alkem Laboratories,2024-05-14,5,2024,434,5.3,2300.93,409.0,110,2026-03-13
+SALE0689,MED018,Ciprofloxacin 500mg,Antibiotic,South,Apex Pharma South,Dr. Reddy's Lab,2020-07-09,7,2020,114,13.56,1545.52,553.0,108,2021-10-12
+SALE0147,MED004,Atorvastatin 10mg,Cardiovascular,West,Mumbai Med Dist.,Aurobindo Pharma,2023-07-27,7,2023,380,12.91,4906.81,410.0,111,2025-02-21
+SALE0417,MED011,Amlodipine 5mg,Cardiovascular,East,EastCare Dist.,Cipla Ltd.,2021-04-16,4,2021,113,6.19,699.5,188.0,55,2022-06-19
+SALE0516,MED013,Glimepiride 2mg,Antidiabetic,Central,Core Health Dist.,Alkem Laboratories,2023-10-27,10,2023,406,8.65,3513.54,351.0,95,
+SALE0226,MED006,Azithromycin 500mg,Antibiotic,West,WestPharma Corp.,Alkem Laboratories,2024-05-05,5,2024,291,15.88,4620.81,73.0,106,2025-10-09
+SALE0574,MED015,Ranitidine 150mg,Gastro,South,Apex Pharma South,Alkem Laboratories,2022-06-29,6,2022,365,4.73,1726.83,387.0,63,2024-05-28
+SALE0660,MED017,Salbutamol Inhaler,Respiratory,East,Eastern MedNet,Alkem Laboratories,2020-01-31,1,2020,451,22.88,10320.35,238.0,86,2021-10-06
+SALE0026,MED001,Paracetamol 500mg,Analgesic,West,WestPharma Corp.,Aurobindo Pharma,2025-12-01,12,2025,556,2.43,1349.94,572.0,148,2026-12-21
+SALE0693,MED018,Ciprofloxacin 500mg,Antibiotic,South,Apex Pharma South,Dr. Reddy's Lab,2025-08-17,8,2025,141,13.43,1893.26,546.0,108,2026-11-27
+SALE0548,MED014,Montelukast 10mg,Antiallergic,West,Sunset Healthcare,Sun Pharmaceutical,2021-04-05,4,2021,241,14.8,3566.29,122.0,126,2022-01-18
+SALE0413,MED011,Amlodipine 5mg,Cardiovascular,South,MedSupply South,Alkem Laboratories,2024-05-21,5,2024,317,6.15,1950.83,532.0,103,2025-04-20
+SALE0430,MED011,Amlodipine 5mg,Cardiovascular,West,Sunset Healthcare,Sun Pharmaceutical,2025-07-20,7,2025,265,6.05,1602.86,474.0,90,2027-05-31
+SALE0021,MED001,Paracetamol 500mg,Analgesic,East,EastCare Dist.,Lupin Limited,2022-01-01,1,2022,543,2.59,1407.8,325.0,64,2023-12-01
+SALE0601,MED016,Clopidogrel 75mg,Cardiovascular,North,MedCare Pharma,Alkem Laboratories,2023-09-16,9,2023,158,19.22,3037.45,133.0,111,2025-08-01
+SALE0276,MED007,Cetirizine 10mg,Antiallergic,Central,,Alkem Laboratories,2021-06-15,6,2021,381,3.73,1421.37,427.0,90,2023-04-16
+SALE0266,MED007,Cetirizine 10mg,Antiallergic,West,Sunset Healthcare,Lupin Limited,2021-08-07,8,2021,374,3.88,1449.58,149.0,59,2022-04-12
+SALE0126,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2021-04-15,4,2021,302,11.96,3613.35,292.0,88,2022-03-06
+SALE0393,MED010,Ibuprofen 400mg,Analgesic,Central,Heartland Pharma,Cipla Ltd.,2021-01-09,1,2021,156,4.18,651.58,296.0,63,2021-10-20
+SALE0234,MED006,Azithromycin 500mg,Antibiotic,Central,Central MedStore,Cipla Ltd.,2023-10-11,10,2023,515,15.75,8112.13,177.0,150,2024-09-21
+SALE0232,MED006,Azithromycin 500mg,Antibiotic,West,WestPharma Corp.,Alkem Laboratories,2023-10-31,10,2023,489,15.17,7419.8,160.0,106,2024-10-03
+SALE0565,MED015,Ranitidine 150mg,Gastro,North,MedCare Pharma,Cipla Ltd.,2020-02-06,2,2020,477,4.67,2226.54,28.0,112,2021-03-21
+SALE0471,MED012,Doxycycline 100mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2024-11-14,11,2024,187,11.32,2117.19,336.0,58,2025-11-08
+SALE0527,MED014,Montelukast 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2024-08-22,8,2024,344,14.48,4981.57,404.0,72,2025-06-01
+SALE0581,MED015,Ranitidine 150mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2024-08-19,8,2024,123,4.44,546.04,225.0,133,2026-01-31
+SALE0440,MED011,Amlodipine 5mg,Cardiovascular,Central,Core Health Dist.,Aurobindo Pharma,2024-08-12,8,2024,132,6.32,834.75,149.0,64,2025-06-23
+SALE0275,MED007,Cetirizine 10mg,Antiallergic,Central,Central MedStore,Alkem Laboratories,2022-08-27,8,2022,242,3.92,948.9,397.0,90,2024-06-15
+SALE0305,MED008,Losartan 50mg,Cardiovascular,West,Sunset Healthcare,Alkem Laboratories,2020-04-19,4,2020,360,9.73,3504.38,253.0,130,2020-12-07
+SALE0293,MED008,Losartan 50mg,Cardiovascular,South,Apex Pharma South,Sun Pharmaceutical,2023-06-17,6,2023,229,9.71,2224.52,537.0,147,2025-03-26
+SALE0700,MED018,Ciprofloxacin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2021-11-29,11,2021,288,13.94,4014.48,206.0,123,2023-11-02
+SALE0534,MED014,Montelukast 10mg,Antiallergic,South,SouthMed Traders,Lupin Limited,2025-07-03,7,2025,117,13.97,1634.56,109.0,87,2026-10-27
+SALE0161,MED005,Omeprazole 20mg,Gastro,North,PharmaLink North,Cipla Ltd.,2023-04-24,4,2023,118,6.91,815.1,301.0,139,2023-10-29
+SALE0758,MED019,Vitamin D3 60K IU,Supplement,Central,Heartland Pharma,Cipla Ltd.,2025-01-18,1,2025,350,9.32,3261.58,148.0,91,2026-03-14
+SALE0768,MED020,Aspirin 75mg,Cardiovascular,North,MedCare Pharma,Dr. Reddy's Lab,2020-01-01,1,2020,537,3.62,1944.9,372.0,117,2021-04-18
+SALE0022,MED001,Paracetamol 500mg,Analgesic,East,EastCare Dist.,Lupin Limited,2022-03-25,3,2022,169,2.42,408.2,563.0,64,2022-09-21
+SALE0208,MED006,Azithromycin 500mg,Antibiotic,North,MedCare Pharma,Alkem Laboratories,2023-03-31,3,2023,226,15.6,3524.68,460.0,131,2024-03-24
+SALE0478,MED012,Doxycycline 100mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2025-04-16,4,2025,245,10.81,2647.98,56.0,116,2026-12-16
+SALE0511,MED013,Glimepiride 2mg,Antidiabetic,West,Mumbai Med Dist.,Aurobindo Pharma,2022-06-17,6,2022,358,8.65,3096.63,383.0,111,2023-06-09
+SALE0235,MED006,Azithromycin 500mg,Antibiotic,Central,Central MedStore,Cipla Ltd.,2022-01-10,1,2022,654,16.08,10517.7,189.0,150,2023-09-30
+SALE0167,MED005,Omeprazole 20mg,Gastro,North,,Cipla Ltd.,2025-05-27,5,2025,234,6.69,1565.54,137.0,139,2027-03-17
+SALE0389,MED010,Ibuprofen 400mg,Analgesic,West,WestPharma Corp.,Cipla Ltd.,2024-06-12,6,2024,369,4.26,1570.59,481.0,52,2026-04-25
+SALE0506,MED013,Glimepiride 2mg,Antidiabetic,West,Mumbai Med Dist.,Aurobindo Pharma,2022-10-17,10,2022,505,8.44,4260.52,39.0,111,2024-05-10
+SALE0402,MED011,Amlodipine 5mg,Cardiovascular,North,PharmaLink North,Dr. Reddy's Lab,2023-08-06,8,2023,408,5.92,2414.35,,92,2024-08-01
+SALE0225,MED006,Azithromycin 500mg,Antibiotic,West,WestPharma Corp.,Alkem Laboratories,2024-12-04,12,2024,519,15.07,7820.11,401.0,106,2026-03-18
+SALE0518,MED013,Glimepiride 2mg,Antidiabetic,Central,Core Health Dist.,Alkem Laboratories,2024-02-03,2,2024,156,8.77,1368.31,425.0,95,2024-11-12
+SALE0034,MED001,Paracetamol 500mg,Analgesic,Central,Heartland Pharma,Dr. Reddy's Lab,2023-10-21,10,2023,139,2.42,336.73,479.0,109,2024-09-08
+SALE0105,MED003,Metformin 500mg,Antidiabetic,West,Mumbai Med Dist.,Lupin Limited,2023-08-24,8,2023,163,5.12,835.29,284.0,113,2025-02-02
+SALE0446,MED012,Doxycycline 100mg,Antibiotic,North,MedCare Pharma,Sun Pharmaceutical,2025-07-19,7,2025,176,10.96,1928.54,580.0,141,2026-05-28
+SALE0344,MED009,Pantoprazole 40mg,Gastro,East,Bengal Pharma Hub,Aurobindo Pharma,2020-05-09,5,2020,201,7.7,1548.05,450.0,140,2021-11-23
+SALE0714,MED018,Ciprofloxacin 500mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2023-11-11,11,2023,644,14.13,9096.74,141.0,150,2024-12-30
+SALE0419,MED011,Amlodipine 5mg,Cardiovascular,East,EastCare Dist.,Cipla Ltd.,2022-08-07,8,2022,274,5.91,1618.98,462.0,55,2024-03-14
+SALE0604,MED016,Clopidogrel 75mg,Cardiovascular,North,MedCare Pharma,Alkem Laboratories,2021-02-12,2,2021,260,19.57,5087.1,,111,2022-06-27
+SALE0008,MED001,Paracetamol 500mg,Analgesic,North,PharmaLink North,Lupin Limited,2024-01-21,1,2024,450,2.39,1076.57,253.0,53,
+SALE0210,MED006,Azithromycin 500mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2024-06-14,6,2024,313,14.85,4647.81,99.0,118,
+SALE0701,MED018,Ciprofloxacin 500mg,ANTIBIOTIC,East,,Sun Pharmaceutical,2022-12-19,12,2022,282,13.58,3830.37,484.0,123,2023-08-26
+SALE0481,MED013,Glimepiride 2mg,Antidiabetic,North,MedCare Pharma,Aurobindo Pharma,2024-06-30,6,2024,124,8.71,1079.73,338.0,55,2025-11-27
+SALE0099,MED003,Metformin 500mg,Antidiabetic,East,EastCare Dist.,Cipla Ltd.,2023-05-20,5,2023,397,5.0,1986.17,599.0,63,2023-12-28
+SALE0084,MED003,Metformin 500mg,Antidiabetic,North,MedCare Pharma,Alkem Laboratories,2022-08-05,8,2022,271,5.31,1438.29,85.0,110,2024-03-31
+SALE0444,MED012,Doxycycline 100mg,Antibiotic,North,MedCare Pharma,Sun Pharmaceutical,2025-06-22,6,2025,220,11.61,2554.9,115.0,141,2027-04-02
+SALE0243,MED007,Cetirizine 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2020-04-19,4,2020,230,3.9,897.18,261.0,65,2021-11-15
+SALE0252,MED007,Cetirizine 10mg,Antiallergic,South,,Alkem Laboratories,2024-01-17,1,2024,205,3.92,803.02,539.0,129,2024-08-04
+SALE0487,MED013,Glimepiride 2mg,Antidiabetic,North,MedCare Pharma,Aurobindo Pharma,2023-02-20,2,2023,144,8.17,1177.12,552.0,55,2024-10-14
+SALE0406,MED011,Amlodipine 5mg,Cardiovascular,North,PharmaLink North,Dr. Reddy's Lab,2025-03-05,3,2025,408,6.28,2562.89,90.0,92,2026-10-24
+SALE0192,MED005,Omeprazole 20mg,Gastro,West,Sunset Healthcare,Aurobindo Pharma,2021-01-24,1,2021,328,6.91,2267.23,403.0,63,2021-12-26
+SALE0665,MED017,Salbutamol Inhaler,Respiratory,West,Mumbai Med Dist.,Alkem Laboratories,2025-12-30,12,2025,152,22.77,3460.48,66.0,65,2026-09-10
+SALE0681,MED018,Ciprofloxacin 500mg,Antibiotic,North,PharmaLink North,Sun Pharmaceutical,2020-11-09,11,2020,470,13.14,6173.78,539.0,83,2021-06-08
+SALE0241,MED007,Cetirizine 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2023-03-13,3,2023,156,3.81,594.58,545.0,65,2024-02-06
+SALE0458,MED012,Doxycycline 100mg,Antibiotic,East,Eastern MedNet,Alkem Laboratories,2024-12-17,12,2024,246,10.75,2645.12,146.0,71,2026-07-13
+SALE0258,MED007,Cetirizine 10mg,Antiallergic,East,Bengal Pharma Hub,Sun Pharmaceutical,2022-11-03,11,2022,155,3.78,585.83,385.0,55,2023-06-19
+SALE0765,MED020,Aspirin 75mg,Cardiovascular,North,MedCare Pharma,Dr. Reddy's Lab,2025-02-13,2,2025,558,3.63,2026.69,465.0,117,2027-01-30
+SALE0245,MED007,Cetirizine 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2021-08-21,8,2021,117,4.06,475.35,503.0,65,2022-07-09
+SALE0606,MED016,Clopidogrel 75mg,Cardiovascular,North,MedCare Pharma,Alkem Laboratories,2021-07-20,7,2021,371,18.58,6891.76,468.0,111,2022-10-17
+SALE0512,MED013,Glimepiride 2mg,Antidiabetic,West,Mumbai Med Dist.,Aurobindo Pharma,2021-12-22,12,2021,320,8.66,2770.31,387.0,111,2022-07-18
+SALE0751,MED019,Vitamin D3 60K IU,Supplement,West,Mumbai Med Dist.,Cipla Ltd.,2024-01-15,1,2024,513,9.28,4760.13,372.0,107,2024-08-02
+SALE0599,MED015,Ranitidine 150mg,Gastro,Central,Central MedStore,Lupin Limited,2022-03-24,3,2022,361,4.49,1621.24,555.0,96,2023-04-14
+SALE0466,MED012,Doxycycline 100mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2023-03-19,3,2023,456,11.5,5243.62,453.0,58,2024-10-30
+SALE0437,MED011,Amlodipine 5mg,Cardiovascular,Central,Core Health Dist.,Aurobindo Pharma,2021-11-10,11,2021,426,5.92,2522.36,231.0,64,2022-07-08
+SALE0397,MED010,Ibuprofen 400mg,Analgesic,Central,Heartland Pharma,Cipla Ltd.,2025-11-04,11,2025,239,4.06,970.62,295.0,63,2027-03-07
+SALE0306,MED008,Losartan 50mg,Cardiovascular,West,Sunset Healthcare,Alkem Laboratories,2025-05-21,5,2025,160,9.51,1520.91,409.0,130,2026-04-17
+SALE0119,MED003,Metformin 500mg,Antidiabetic,Central,Central MedStore,Alkem Laboratories,2021-09-03,9,2021,411,4.98,2048.54,274.0,111,2022-07-01
+SALE0629,MED016,Clopidogrel 75mg,Cardiovascular,West,Mumbai Med Dist.,Alkem Laboratories,2025-02-16,2,2025,543,18.91,10267.01,530.0,87,2025-08-19
+SALE0538,MED014,Montelukast 10mg,Antiallergic,East,EastCare Dist.,Alkem Laboratories,2020-07-01,7,2020,182,14.35,2612.1,295.0,119,2021-03-01
+SALE0311,MED008,Losartan 50mg,Cardiovascular,West,Sunset Healthcare,Alkem Laboratories,2024-03-23,3,2024,307,9.26,2843.58,565.0,130,2025-09-04
+SALE0137,MED004,Atorvastatin 10mg,Cardiovascular,East,Eastern MedNet,Cipla Ltd.,2025-08-03,8,2025,348,11.84,4121.71,293.0,129,2026-06-13
+SALE0316,MED008,Losartan 50mg,Cardiovascular,Central,Central MedStore,Sun Pharmaceutical,2021-08-22,8,2021,172,9.72,1672.43,,85,2023-02-07
+SALE0607,MED016,Clopidogrel 75mg,Cardiovascular,North,MedCare Pharma,Alkem Laboratories,2021-01-15,1,2021,424,18.3,7759.46,,111,2022-08-27
+SALE0746,MED019,Vitamin D3 60K IU,Supplement,West,Mumbai Med Dist.,Cipla Ltd.,2023-01-10,1,2023,292,9.32,2721.64,220.0,107,2023-12-05
+SALE0789,MED020,Aspirin 75mg,Cardiovascular,West,WestPharma Corp.,Cipla Ltd.,2020-09-02,9,2020,110,3.38,371.68,569.0,111,2021-06-18
+SALE0748,MED019,Vitamin D3 60K IU,Supplement,West,Mumbai Med Dist.,Cipla Ltd.,2025-10-18,10,2025,405,9.26,3749.0,327.0,107,2026-12-28
+SALE0727,MED019,Vitamin D3 60K IU,Supplement,North,MedCare Pharma,Lupin Limited,2025-08-22,8,2025,198,8.66,1713.75,545.0,150,2026-11-08
+SALE0535,MED014,Montelukast 10mg,Antiallergic,South,,Lupin Limited,2025-05-21,5,2025,144,14.27,2054.77,318.0,87,2026-02-08
+SALE0684,MED018,Ciprofloxacin 500mg,Antibiotic,North,PharmaLink North,Sun Pharmaceutical,2021-07-02,7,2021,269,13.23,3560.21,392.0,83,2023-05-27
+SALE0399,MED010,Ibuprofen 400mg,ANALGESIC,Central,Heartland Pharma,Cipla Ltd.,2023-05-12,5,2023,328,4.14,1358.47,272.0,63,2025-03-29
+SALE0784,MED020,Aspirin 75mg,Cardiovascular,East,EastCare Dist.,Alkem Laboratories,2021-10-11,10,2021,460,3.59,1649.4,582.0,106,2023-09-24
+SALE0141,MED004,Atorvastatin 10mg,Cardiovascular,East,Eastern MedNet,Cipla Ltd.,2023-04-10,4,2023,350,12.3,4303.32,514.0,129,2025-02-01
+SALE0379,MED010,Ibuprofen 400mg,Analgesic,East,Eastern MedNet,Cipla Ltd.,2023-12-22,12,2023,369,4.02,1484.56,435.0,118,2025-10-02
+SALE0638,MED016,Clopidogrel 75mg,Cardiovascular,Central,Heartland Pharma,Aurobindo Pharma,2025-05-21,5,2025,347,19.22,6667.93,447.0,138,2027-05-17
+SALE0786,MED020,Aspirin 75mg,Cardiovascular,West,WestPharma Corp.,Cipla Ltd.,2022-08-24,8,2022,350,3.33,1165.6,302.0,111,2023-06-22
+SALE0774,MED020,Aspirin 75mg,Cardiovascular,South,Apex Pharma South,Aurobindo Pharma,2020-10-07,10,2020,164,3.36,551.63,486.0,51,2022-07-12
+SALE0156,MED004,Atorvastatin 10mg,Cardiovascular,Central,Core Health Dist.,Lupin Limited,2021-11-27,11,2021,188,12.86,2417.65,266.0,105,2023-10-17
+SALE0211,MED006,Azithromycin 500mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2024-10-24,10,2024,377,15.82,5963.62,316.0,118,2025-08-17
+SALE0212,MED006,Azithromycin 500mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2024-07-17,7,2024,104,15.09,1569.16,491.0,118,
+SALE0164,MED005,Omeprazole 20mg,Gastro,North,PharmaLink North,Cipla Ltd.,2020-06-10,6,2020,230,6.48,1491.02,393.0,139,2021-04-20
+SALE0643,MED017,Salbutamol Inhaler,Respiratory,North,PharmaLink North,Cipla Ltd.,2024-05-11,5,2024,188,23.17,4355.56,314.0,68,2024-12-25
+SALE0484,MED013,Glimepiride 2mg,Antidiabetic,North,MedCare Pharma,Aurobindo Pharma,2021-09-08,9,2021,108,8.0,864.01,574.0,55,2023-02-24
+SALE0373,MED010,Ibuprofen 400mg,Analgesic,South,SouthMed Traders,Cipla Ltd.,2020-05-18,5,2020,138,4.27,589.35,26.0,120,2022-01-10
+SALE0436,MED011,Amlodipine 5mg,Cardiovascular,Central,Core Health Dist.,Aurobindo Pharma,2021-04-25,4,2021,503,5.92,2979.28,379.0,64,2023-01-03
+SALE0432,MED011,Amlodipine 5mg,Cardiovascular,West,Sunset Healthcare,Sun Pharmaceutical,2020-05-13,5,2020,181,5.97,1080.77,488.0,90,2022-03-31
+SALE0671,MED017,Salbutamol Inhaler,Respiratory,West,Mumbai Med Dist.,Alkem Laboratories,2020-12-14,12,2020,316,23.04,7281.66,372.0,65,2022-01-14
+SALE0061,MED002,Amoxicillin 250mg,Antibiotic,East,EastCare Dist.,Alkem Laboratories,2022-06-30,6,2022,182,8.72,1586.18,332.0,81,2023-08-17
+SALE0529,MED014,Montelukast 10mg,Antiallergic,South,SouthMed Traders,Lupin Limited,2020-03-23,3,2020,237,14.12,3346.19,370.0,87,2021-03-12
+SALE0783,MED020,Aspirin 75mg,Cardiovascular,East,EastCare Dist.,Alkem Laboratories,2025-11-04,11,2025,629,3.49,2195.52,339.0,106,2027-03-29
+SALE0286,MED008,Losartan 50mg,Cardiovascular,North,MedCare Pharma,Cipla Ltd.,2023-04-01,4,2023,455,9.28,4224.28,435.0,140,2024-07-28
+SALE0035,MED001,Paracetamol 500mg,Analgesic,Central,Heartland Pharma,Dr. Reddy's Lab,2024-09-24,9,2024,158,2.44,385.12,97.0,109,2026-06-19
+SALE0163,MED005,Omeprazole 20mg,GASTRO,North,PharmaLink North,Cipla Ltd.,2023-12-14,12,2023,313,6.88,2154.13,160.0,139,2024-09-18
+SALE0503,MED013,Glimepiride 2mg,Antidiabetic,East,Bengal Pharma Hub,Dr. Reddy's Lab,2023-12-20,12,2023,340,8.21,2791.73,476.0,121,2024-11-16
+SALE0290,MED008,Losartan 50mg,Cardiovascular,South,Apex Pharma South,Sun Pharmaceutical,2022-12-31,12,2022,415,8.93,3703.89,317.0,147,2024-07-26
+SALE0336,MED009,Pantoprazole 40mg,Gastro,South,SouthMed Traders,Aurobindo Pharma,2022-06-13,6,2022,352,7.69,2707.25,103.0,131,2024-05-31
+SALE0075,MED002,Amoxicillin 250mg,Antibiotic,Central,Core Health Dist.,Sun Pharmaceutical,2020-07-08,7,2020,214,8.85,1893.34,94.0,134,2022-04-15
+SALE0759,MED019,Vitamin D3 60K IU,Supplement,Central,Heartland Pharma,Cipla Ltd.,2022-10-27,10,2022,518,8.62,4466.23,190.0,91,2024-06-04
+SALE0221,MED006,Azithromycin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2020-08-21,8,2020,277,14.94,4138.3,112.0,82,2022-07-21
+SALE0070,MED002,Amoxicillin 250mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2021-06-05,6,2021,153,9.14,1397.7,198.0,105,2022-10-06
+SALE0627,MED016,Clopidogrel 75mg,Cardiovascular,West,Mumbai Med Dist.,Alkem Laboratories,2022-02-07,2,2022,226,18.7,4225.65,488.0,87,2023-02-17
+SALE0362,MED010,Ibuprofen 400mg,Analgesic,North,Northern Health Dist.,Lupin Limited,2022-02-09,2,2022,607,4.27,2593.11,242.0,118,2023-12-11
+SALE0580,MED015,Ranitidine 150mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2022-03-07,3,2022,301,4.68,1409.62,562.0,133,2023-07-05
+SALE0685,MED018,Ciprofloxacin 500mg,Antibiotic,North,PharmaLink North,Sun Pharmaceutical,2020-02-13,2,2020,471,14.44,6801.39,189.0,83,2022-01-19
+SALE0451,MED012,Doxycycline 100mg,ANTIBIOTIC,South,SouthMed Traders,Dr. Reddy's Lab,2024-06-11,6,2024,309,11.42,3529.82,259.0,75,2026-02-20
+SALE0442,MED012,Doxycycline 100mg,Antibiotic,North,MedCare Pharma,Sun Pharmaceutical,2023-01-05,1,2023,528,11.15,5885.21,115.0,141,2024-08-19
+SALE0763,MED020,Aspirin 75mg,Cardiovascular,North,MedCare Pharma,Dr. Reddy's Lab,2025-11-27,11,2025,182,3.56,647.42,353.0,117,2027-09-25
+SALE0669,MED017,Salbutamol Inhaler,Respiratory,West,Mumbai Med Dist.,Alkem Laboratories,2021-08-13,8,2021,229,23.43,5365.9,402.0,65,2022-02-20
+SALE0600,MED015,Ranitidine 150mg,Gastro,Central,Central MedStore,Lupin Limited,2024-01-06,1,2024,576,4.44,2559.61,581.0,96,2025-11-24
+SALE0455,MED012,Doxycycline 100mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2021-02-23,2,2021,168,11.63,1953.29,160.0,75,2022-09-17
+SALE0298,MED008,Losartan 50mg,Cardiovascular,East,EastCare Dist.,Aurobindo Pharma,2023-02-19,2,2023,539,8.95,4821.62,119.0,121,2024-09-24
+SALE0475,MED012,Doxycycline 100mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2020-11-11,11,2020,417,11.04,4605.07,531.0,116,2021-10-27
+SALE0634,MED016,Clopidogrel 75mg,Cardiovascular,Central,Heartland Pharma,Aurobindo Pharma,2021-06-30,6,2021,131,19.28,2525.42,544.0,138,2022-10-29
+SALE0106,MED003,Metformin 500mg,Antidiabetic,West,Mumbai Med Dist.,Lupin Limited,2023-02-19,2,2023,525,5.08,2668.92,30.0,113,2025-01-28
+SALE0068,MED002,Amoxicillin 250mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2024-11-01,11,2024,191,9.12,1741.57,341.0,105,2025-09-04
+SALE0530,MED014,Montelukast 10mg,Antiallergic,South,SouthMed Traders,Lupin Limited,2024-03-17,3,2024,198,14.77,2924.29,115.0,87,2025-08-25
+SALE0230,MED006,Azithromycin 500mg,Antibiotic,West,WestPharma Corp.,Alkem Laboratories,2023-09-07,9,2023,158,16.11,2545.88,559.0,106,2024-06-08
+SALE0169,MED005,Omeprazole 20mg,Gastro,South,,Dr. Reddy's Lab,2022-12-19,12,2022,444,6.71,2979.52,288.0,51,2024-07-11
+SALE0698,MED018,Ciprofloxacin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2021-11-12,11,2021,325,13.82,4492.46,435.0,123,2022-05-30
+SALE0568,MED015,Ranitidine 150mg,Gastro,North,MedCare Pharma,Cipla Ltd.,2024-06-14,6,2024,268,4.61,1234.22,403.0,112,2025-09-26
+SALE0219,MED006,Azithromycin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2023-07-18,7,2023,138,15.55,2146.11,330.0,82,2024-10-21
+SALE0079,MED002,Amoxicillin 250mg,Antibiotic,Central,Core Health Dist.,Sun Pharmaceutical,2022-10-17,10,2022,159,9.01,1433.18,563.0,134,2024-03-04
+SALE0294,MED008,Losartan 50mg,Cardiovascular,South,Apex Pharma South,Sun Pharmaceutical,2022-09-13,9,2022,195,8.88,1731.65,308.0,147,2024-07-30
+SALE0647,MED017,Salbutamol Inhaler,Respiratory,North,PharmaLink North,Cipla Ltd.,2023-04-19,4,2023,257,22.91,5888.12,211.0,68,2024-04-10
+SALE0788,MED020,Aspirin 75mg,Cardiovascular,West,WestPharma Corp.,Cipla Ltd.,2024-03-01,3,2024,412,3.38,1392.64,113.0,111,2025-08-09
+SALE0117,MED003,Metformin 500mg,Antidiabetic,Central,Central MedStore,Alkem Laboratories,2024-12-09,12,2024,335,4.97,1663.85,,111,2025-10-01
+SALE0560,MED014,Montelukast 10mg,Antiallergic,Central,Heartland Pharma,Lupin Limited,2024-02-17,2,2024,405,14.9,6034.12,146.0,93,2024-09-15
+SALE0490,MED013,Glimepiride 2mg,Antidiabetic,South,SouthMed Traders,Alkem Laboratories,2023-04-09,4,2023,239,8.76,2093.13,422.0,100,2024-09-04
+SALE0447,MED012,Doxycycline 100mg,Antibiotic,North,MedCare Pharma,Sun Pharmaceutical,2025-06-10,6,2025,254,11.49,2919.41,67.0,141,2026-03-18
+SALE0314,MED008,Losartan 50mg,Cardiovascular,Central,Central MedStore,Sun Pharmaceutical,2025-06-25,6,2025,207,9.36,1936.74,300.0,85,2026-10-12
+SALE0348,MED009,Pantoprazole 40mg,Gastro,West,Mumbai Med Dist.,Dr. Reddy's Lab,2025-12-18,12,2025,464,7.31,3392.13,374.0,98,2026-11-21
+SALE0267,MED007,Cetirizine 10mg,Antiallergic,West,,Lupin Limited,2022-08-24,8,2022,447,3.85,1719.27,600.0,59,2023-03-25
+SALE0582,MED015,Ranitidine 150mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2024-08-03,8,2024,384,4.82,1852.36,166.0,133,2025-12-19
+SALE0374,MED010,Ibuprofen 400mg,Analgesic,South,SouthMed Traders,Cipla Ltd.,2021-07-17,7,2021,301,4.29,1290.39,29.0,120,2022-08-24
+SALE0772,MED020,Aspirin 75mg,Cardiovascular,South,Apex Pharma South,Aurobindo Pharma,2022-06-22,6,2022,155,3.54,549.3,549.0,51,2023-09-23
+SALE0071,MED002,Amoxicillin 250mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2024-07-21,7,2024,344,8.58,2950.97,235.0,105,2026-04-02
+SALE0337,MED009,Pantoprazole 40mg,Gastro,East,Bengal Pharma Hub,Aurobindo Pharma,2024-01-21,1,2024,210,7.21,1513.92,580.0,140,2025-12-18
+SALE0505,MED013,Glimepiride 2mg,Antidiabetic,West,Mumbai Med Dist.,Aurobindo Pharma,2020-09-06,9,2020,118,8.1,955.24,224.0,111,2022-08-25
+SALE0460,MED012,Doxycycline 100mg,Antibiotic,East,Eastern MedNet,Alkem Laboratories,2022-10-13,10,2022,398,11.45,4556.19,311.0,71,2023-05-08
+SALE0543,MED014,Montelukast 10mg,Antiallergic,East,EastCare Dist.,Alkem Laboratories,2025-01-13,1,2025,288,14.21,4092.69,236.0,119,2026-01-25
+SALE0078,MED002,Amoxicillin 250mg,Antibiotic,Central,Core Health Dist.,Sun Pharmaceutical,2022-06-15,6,2022,170,8.92,1516.64,495.0,134,2023-02-01
+SALE0566,MED015,Ranitidine 150mg,Gastro,North,MedCare Pharma,Cipla Ltd.,2022-10-30,10,2022,461,4.51,2079.35,301.0,112,
+SALE0144,MED004,Atorvastatin 10mg,Cardiovascular,East,Eastern MedNet,Cipla Ltd.,2022-12-30,12,2022,129,12.15,1567.38,521.0,129,2023-11-27
+SALE0285,MED008,Losartan 50mg,Cardiovascular,North,MedCare Pharma,Cipla Ltd.,2022-12-20,12,2022,536,9.37,5020.76,51.0,140,2024-11-08
+SALE0016,MED001,Paracetamol 500mg,Analgesic,South,SouthMed Traders,Sun Pharmaceutical,2024-06-23,6,2024,202,2.62,530.13,,62,2026-05-09
+SALE0418,MED011,Amlodipine 5mg,Cardiovascular,East,EastCare Dist.,Cipla Ltd.,2025-10-14,10,2025,192,6.0,1151.41,456.0,55,2027-07-29
+SALE0456,MED012,Doxycycline 100mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2021-06-29,6,2021,409,10.8,4417.2,563.0,75,2022-01-03
+SALE0199,MED005,Omeprazole 20mg,Gastro,Central,Core Health Dist.,Dr. Reddy's Lab,2022-12-31,12,2022,139,6.94,964.36,336.0,58,2024-06-10
+SALE0450,MED012,Doxycycline 100mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2024-01-16,1,2024,246,11.38,2800.53,189.0,75,2024-09-05
+SALE0132,MED004,Atorvastatin 10mg,Cardiovascular,South,MedSupply South,Dr. Reddy's Lab,2022-01-13,1,2022,505,12.79,6458.78,113.0,106,2023-11-05
+SALE0519,MED013,Glimepiride 2mg,Antidiabetic,Central,Core Health Dist.,Alkem Laboratories,2023-10-10,10,2023,235,8.8,2067.93,467.0,95,2025-08-18
+SALE0032,MED001,Paracetamol 500mg,Analgesic,West,WestPharma Corp.,Aurobindo Pharma,2025-04-21,4,2025,242,2.4,580.61,461.0,148,2026-10-15
+SALE0416,MED011,Amlodipine 5mg,Cardiovascular,South,MedSupply South,Alkem Laboratories,2025-06-01,6,2025,220,6.06,1333.7,483.0,103,2026-10-20
+SALE0679,MED017,Salbutamol Inhaler,Respiratory,Central,Core Health Dist.,Cipla Ltd.,2023-09-20,9,2023,305,22.18,6765.56,332.0,74,2025-07-29
+SALE0257,MED007,Cetirizine 10mg,Antiallergic,East,Bengal Pharma Hub,Sun Pharmaceutical,2022-03-28,3,2022,112,3.83,428.5,427.0,55,2024-01-21
+SALE0121,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2024-10-22,10,2024,263,11.85,3117.78,121.0,88,2025-11-18
+SALE0155,MED004,Atorvastatin 10mg,Cardiovascular,Central,Core Health Dist.,Lupin Limited,2024-03-15,3,2024,274,12.44,3408.19,599.0,105,2025-03-14
+SALE0321,MED009,Pantoprazole 40mg,Gastro,North,PharmaLink North,Sun Pharmaceutical,2025-05-02,5,2025,310,7.69,2384.5,314.0,102,2026-09-22
+SALE0182,MED005,Omeprazole 20mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2021-12-15,12,2021,232,6.48,1502.79,35.0,119,2023-06-14
+SALE0181,MED005,Omeprazole 20mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2020-01-12,1,2020,358,6.56,2347.9,153.0,119,2021-03-23
+SALE0351,MED009,Pantoprazole 40mg,Gastro,West,Mumbai Med Dist.,Dr. Reddy's Lab,2022-04-24,4,2022,101,7.15,722.17,69.0,98,2023-06-28
+SALE0663,MED017,Salbutamol Inhaler,Respiratory,East,Eastern MedNet,Alkem Laboratories,2020-08-10,8,2020,181,22.63,4096.15,253.0,86,2021-10-28
+SALE0010,MED001,Paracetamol 500mg,Analgesic,South,SouthMed Traders,Sun Pharmaceutical,2023-12-26,12,2023,309,2.55,788.09,93.0,62,2024-12-15
+SALE0653,MED017,Salbutamol Inhaler,Respiratory,South,SouthMed Traders,Sun Pharmaceutical,2024-07-10,7,2024,110,23.36,2569.89,359.0,124,2025-12-11
+SALE0382,MED010,Ibuprofen 400mg,Analgesic,East,Eastern MedNet,Cipla Ltd.,2021-12-02,12,2021,198,4.17,826.1,359.0,118,2022-09-05
+SALE0202,MED006,Azithromycin 500mg,Antibiotic,North,MedCare Pharma,Alkem Laboratories,2023-10-28,10,2023,170,15.95,2710.77,106.0,131,2024-06-17
+SALE0251,MED007,Cetirizine 10mg,Antiallergic,South,Apex Pharma South,Alkem Laboratories,2023-12-16,12,2023,321,3.78,1212.75,107.0,129,2025-12-01
+SALE0737,MED019,Vitamin D3 60K IU,Supplement,East,Eastern MedNet,Lupin Limited,2024-02-29,2,2024,463,9.36,4332.9,301.0,111,2026-01-11
+SALE0631,MED016,Clopidogrel 75mg,Cardiovascular,West,Mumbai Med Dist.,Alkem Laboratories,2021-12-26,12,2021,655,19.34,12664.84,151.0,87,2022-10-08
+SALE0678,MED017,Salbutamol Inhaler,Respiratory,Central,Core Health Dist.,Cipla Ltd.,2022-06-26,6,2022,406,22.36,9076.65,388.0,74,2023-05-09
+SALE0473,MED012,Doxycycline 100mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2022-11-27,11,2022,210,11.48,2410.75,295.0,116,2023-09-23
+SALE0127,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2020-10-19,10,2020,112,12.16,1362.08,315.0,88,2022-07-10
+SALE0041,MED002,Amoxicillin 250mg,Antibiotic,North,PharmaLink North,Cipla Ltd.,2020-07-24,7,2020,316,9.12,2880.96,563.0,57,2021-06-30
+SALE0692,MED018,Ciprofloxacin 500mg,Antibiotic,South,Apex Pharma South,Dr. Reddy's Lab,2024-07-20,7,2024,252,13.59,3423.71,513.0,108,2025-01-22
+SALE0469,MED012,Doxycycline 100mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2023-08-31,8,2023,263,11.49,3023.14,87.0,58,2025-01-09
+SALE0513,MED013,Glimepiride 2mg,Antidiabetic,Central,Core Health Dist.,Alkem Laboratories,2021-08-05,8,2021,388,8.68,3368.94,524.0,95,2022-12-14
+SALE0204,MED006,Azithromycin 500mg,Antibiotic,North,,Alkem Laboratories,2024-12-19,12,2024,594,15.77,9365.62,444.0,131,2026-03-23
+SALE0191,MED005,Omeprazole 20mg,Gastro,West,Sunset Healthcare,Aurobindo Pharma,2025-01-23,1,2025,271,7.02,1903.14,428.0,63,2026-09-20
+SALE0091,MED003,Metformin 500mg,Antidiabetic,South,MedSupply South,Alkem Laboratories,2025-03-06,3,2025,158,5.14,811.67,236.0,101,2026-12-11
+SALE0497,MED013,Glimepiride 2mg,Antidiabetic,East,Bengal Pharma Hub,Dr. Reddy's Lab,2022-10-20,10,2022,145,8.66,1255.01,163.0,121,2023-08-20
+SALE0324,MED009,Pantoprazole 40mg,Gastro,North,PharmaLink North,Sun Pharmaceutical,2025-07-22,7,2025,183,7.85,1435.93,316.0,102,2026-02-25
+SALE0102,MED003,Metformin 500mg,Antidiabetic,East,EastCare Dist.,Cipla Ltd.,2021-09-18,9,2021,252,5.21,1313.25,296.0,63,2023-07-25
+SALE0521,MED014,Montelukast 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2024-03-29,3,2024,281,14.4,4045.82,201.0,72,2024-09-26
+SALE0390,MED010,Ibuprofen 400mg,ANALGESIC,West,WestPharma Corp.,Cipla Ltd.,2022-07-23,7,2022,230,4.15,953.97,210.0,52,2024-02-12
+SALE0761,MED020,Aspirin 75mg,Cardiovascular,North,MedCare Pharma,Dr. Reddy's Lab,2020-12-06,12,2020,193,3.38,652.21,419.0,117,2022-04-16
+SALE0396,MED010,Ibuprofen 400mg,Analgesic,Central,Heartland Pharma,Cipla Ltd.,2024-04-26,4,2024,87,4.15,361.3,106.0,63,2025-06-28
+SALE0300,MED008,Losartan 50mg,Cardiovascular,East,EastCare Dist.,Aurobindo Pharma,2025-09-16,9,2025,274,8.88,2432.33,160.0,121,2027-02-19
+SALE0020,MED001,Paracetamol 500mg,Analgesic,East,EastCare Dist.,Lupin Limited,2023-04-17,4,2023,250,2.38,593.95,289.0,64,2025-03-09
+SALE0111,MED003,Metformin 500mg,Antidiabetic,West,Mumbai Med Dist.,Lupin Limited,2025-02-01,2,2025,263,5.06,1330.75,217.0,113,2026-06-19
+SALE0709,MED018,Ciprofloxacin 500mg,Antibiotic,West,WestPharma Corp.,Lupin Limited,2024-07-31,7,2024,161,14.09,2268.27,27.0,111,2026-07-16
+SALE0549,MED014,Montelukast 10mg,Antiallergic,West,Sunset Healthcare,Sun Pharmaceutical,2021-02-17,2,2021,338,15.26,5157.47,440.0,126,2022-05-13
+SALE0398,MED010,Ibuprofen 400mg,Analgesic,Central,Heartland Pharma,Cipla Ltd.,2023-01-04,1,2023,392,4.06,1591.61,302.0,63,2024-09-06
+SALE0069,MED002,Amoxicillin 250mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2023-05-15,5,2023,281,8.67,2436.23,432.0,105,
+SALE0009,MED001,Paracetamol 500mg,Analgesic,South,SouthMed Traders,Sun Pharmaceutical,2024-04-05,4,2024,213,2.58,550.29,186.0,62,2025-10-16
+SALE0477,MED012,Doxycycline 100mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2025-09-15,9,2025,74,11.61,858.88,270.0,116,2026-04-30
+SALE0055,MED002,Amoxicillin 250mg,Antibiotic,South,MedSupply South,Alkem Laboratories,2021-09-02,9,2021,277,8.64,2392.05,585.0,117,2022-07-30
+SALE0278,MED007,Cetirizine 10mg,Antiallergic,Central,Central MedStore,Alkem Laboratories,2023-07-22,7,2023,284,3.89,1103.82,549.0,90,2025-01-04
+SALE0206,MED006,Azithromycin 500mg,Antibiotic,North,MedCare Pharma,Alkem Laboratories,2025-06-16,6,2025,314,14.89,4675.73,424.0,131,2026-02-07
+SALE0291,MED008,Losartan 50mg,Cardiovascular,South,Apex Pharma South,Sun Pharmaceutical,2024-09-08,9,2024,242,9.67,2341.14,355.0,147,2026-01-21
+SALE0062,MED002,Amoxicillin 250mg,Antibiotic,East,EastCare Dist.,Alkem Laboratories,2022-07-02,7,2022,95,8.66,822.81,305.0,81,2023-03-10
+SALE0175,MED005,Omeprazole 20mg,Gastro,South,SouthMed Traders,Dr. Reddy's Lab,2025-06-27,6,2025,319,7.11,2267.14,53.0,51,2027-01-07
+SALE0262,MED007,Cetirizine 10mg,Antiallergic,East,Bengal Pharma Hub,Sun Pharmaceutical,2022-01-09,1,2022,452,3.75,1692.75,355.0,55,2023-05-06
+SALE0045,MED002,Amoxicillin 250mg,Antibiotic,North,PharmaLink North,Cipla Ltd.,2023-07-10,7,2023,160,8.43,1348.32,327.0,57,2025-04-18
+SALE0540,MED014,Montelukast 10mg,Antiallergic,East,EastCare Dist.,Alkem Laboratories,2022-07-20,7,2022,252,14.53,3662.58,555.0,119,2024-03-19
+SALE0386,MED010,Ibuprofen 400mg,Analgesic,West,WestPharma Corp.,Cipla Ltd.,2023-05-10,5,2023,159,4.23,672.25,418.0,52,2024-10-10
+SALE0019,MED001,Paracetamol 500mg,Analgesic,East,EastCare Dist.,Lupin Limited,2021-04-14,4,2021,466,2.56,1194.23,368.0,64,2022-02-02
+SALE0145,MED004,Atorvastatin 10mg,Cardiovascular,West,Mumbai Med Dist.,Aurobindo Pharma,2023-11-14,11,2023,330,12.45,4109.77,486.0,111,2025-04-06
+SALE0664,MED017,Salbutamol Inhaler,Respiratory,East,Eastern MedNet,Alkem Laboratories,2024-07-27,7,2024,233,22.29,5192.41,343.0,86,2025-02-09
+SALE0265,MED007,Cetirizine 10mg,Antiallergic,West,Sunset Healthcare,Lupin Limited,2024-07-21,7,2024,229,4.0,915.42,183.0,59,2025-02-17
+SALE0536,MED014,Montelukast 10mg,Antiallergic,South,SouthMed Traders,Lupin Limited,2025-04-23,4,2025,132,14.55,1920.5,520.0,87,2026-07-18
+SALE0209,MED006,Azithromycin 500mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2022-07-31,7,2022,291,15.86,4615.89,382.0,118,2023-04-10
+SALE0217,MED006,Azithromycin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2022-03-19,3,2022,195,16.01,3121.16,97.0,82,2023-03-15
+SALE0551,MED014,Montelukast 10mg,Antiallergic,West,Sunset Healthcare,Sun Pharmaceutical,2023-02-02,2,2023,314,14.86,4665.95,431.0,126,2023-09-09
+SALE0215,MED006,Azithromycin 500mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2021-11-19,11,2021,167,15.0,2504.65,542.0,118,2022-12-02
+SALE0340,MED009,Pantoprazole 40mg,GASTRO,East,Bengal Pharma Hub,Aurobindo Pharma,2024-12-29,12,2024,175,7.51,1314.24,487.0,140,2025-08-25
+SALE0024,MED001,Paracetamol 500mg,Analgesic,East,EastCare Dist.,Lupin Limited,2020-08-25,8,2020,218,2.61,569.36,107.0,64,2022-07-03
+SALE0483,MED013,Glimepiride 2mg,Antidiabetic,North,MedCare Pharma,Aurobindo Pharma,2022-09-20,9,2022,287,8.8,2524.56,220.0,55,2023-11-25
+SALE0461,MED012,Doxycycline 100mg,Antibiotic,East,Eastern MedNet,Alkem Laboratories,2023-05-20,5,2023,175,11.21,1961.87,421.0,71,2024-09-13
+SALE0578,MED015,Ranitidine 150mg,Gastro,East,,Cipla Ltd.,2023-09-19,9,2023,236,4.51,1063.24,140.0,133,2025-07-11
+SALE0114,MED003,Metformin 500mg,Antidiabetic,Central,Central MedStore,Alkem Laboratories,2022-03-06,3,2022,223,5.03,1122.43,34.0,111,2024-03-01
+SALE0352,MED009,Pantoprazole 40mg,Gastro,West,Mumbai Med Dist.,Dr. Reddy's Lab,2020-06-30,6,2020,238,7.53,1792.1,77.0,98,2021-05-19
+SALE0015,MED001,Paracetamol 500mg,Analgesic,South,SouthMed Traders,Sun Pharmaceutical,2022-12-20,12,2022,215,2.52,540.8,289.0,62,2024-08-29
+SALE0295,MED008,Losartan 50mg,Cardiovascular,South,Apex Pharma South,Sun Pharmaceutical,2025-04-11,4,2025,224,9.62,2155.52,461.0,147,2026-02-22
+SALE0619,MED016,Clopidogrel 75mg,Cardiovascular,East,EastCare Dist.,Lupin Limited,2025-02-23,2,2025,439,18.8,8254.04,530.0,146,2026-11-22
+SALE0593,MED015,Ranitidine 150mg,Gastro,Central,,Lupin Limited,2020-06-02,6,2020,268,4.49,1202.69,567.0,96,2021-01-17
+SALE0642,MED017,Salbutamol Inhaler,Respiratory,North,PharmaLink North,Cipla Ltd.,2024-01-09,1,2024,361,23.33,8421.44,595.0,68,2025-02-21
+SALE0587,MED015,Ranitidine 150mg,Gastro,West,Mumbai Med Dist.,Lupin Limited,2025-12-15,12,2025,222,4.37,970.56,274.0,66,2027-01-30
+SALE0609,MED016,Clopidogrel 75mg,Cardiovascular,South,MedSupply South,Sun Pharmaceutical,2021-06-26,6,2021,397,19.81,7864.64,183.0,64,2022-04-08
+SALE0680,MED017,Salbutamol Inhaler,Respiratory,Central,Core Health Dist.,Cipla Ltd.,2021-03-21,3,2021,200,21.56,4311.89,307.0,74,2022-02-07
+SALE0383,MED010,Ibuprofen 400mg,Analgesic,East,Eastern MedNet,Cipla Ltd.,2025-12-03,12,2025,151,4.37,659.65,600.0,118,2027-09-30
+SALE0205,MED006,Azithromycin 500mg,Antibiotic,North,MedCare Pharma,Alkem Laboratories,2022-06-01,6,2022,390,15.36,5989.8,133.0,131,2023-09-14
+SALE0240,MED006,Azithromycin 500mg,Antibiotic,Central,Central MedStore,Cipla Ltd.,2022-10-21,10,2022,133,16.18,2152.42,587.0,150,2023-08-02
+SALE0046,MED002,Amoxicillin 250mg,Antibiotic,North,PharmaLink North,Cipla Ltd.,2023-07-19,7,2023,454,8.32,3777.58,596.0,57,2024-04-26
+SALE0452,MED012,Doxycycline 100mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2021-01-08,1,2021,501,10.88,5450.39,99.0,75,2021-11-19
+SALE0150,MED004,Atorvastatin 10mg,Cardiovascular,West,Mumbai Med Dist.,Aurobindo Pharma,2021-09-24,9,2021,122,12.98,1583.78,366.0,111,2023-05-04
+SALE0453,MED012,Doxycycline 100mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2022-07-15,7,2022,313,10.65,3333.58,371.0,75,2023-05-14
+SALE0359,MED009,Pantoprazole 40mg,Gastro,Central,Core Health Dist.,Cipla Ltd.,2020-08-24,8,2020,317,7.44,2357.65,562.0,79,2021-07-07
+SALE0174,MED005,Omeprazole 20mg,Gastro,South,SouthMed Traders,Dr. Reddy's Lab,2024-09-12,9,2024,394,6.57,2586.64,444.0,51,2025-06-20
+SALE0770,MED020,Aspirin 75mg,Cardiovascular,South,Apex Pharma South,Aurobindo Pharma,2022-08-05,8,2022,89,3.39,301.8,594.0,51,2024-04-23
+SALE0025,MED001,Paracetamol 500mg,Analgesic,West,WestPharma Corp.,Aurobindo Pharma,2021-05-30,5,2021,149,2.61,389.15,189.0,148,2022-08-24
+SALE0353,MED009,Pantoprazole 40mg,Gastro,Central,Core Health Dist.,Cipla Ltd.,2023-07-30,7,2023,328,7.63,2502.44,348.0,79,2024-09-24
+SALE0329,MED009,Pantoprazole 40mg,Gastro,South,SouthMed Traders,Aurobindo Pharma,2024-07-18,7,2024,255,7.19,1833.46,117.0,131,2025-07-22
+SALE0196,MED005,Omeprazole 20mg,Gastro,Central,Core Health Dist.,Dr. Reddy's Lab,2023-07-03,7,2023,188,6.81,1279.35,178.0,58,2025-05-06
+SALE0650,MED017,Salbutamol Inhaler,Respiratory,South,SouthMed Traders,Sun Pharmaceutical,2021-09-21,9,2021,247,23.12,5709.59,328.0,124,2023-08-04
+SALE0375,MED010,Ibuprofen 400mg,Analgesic,South,SouthMed Traders,Cipla Ltd.,2025-09-02,9,2025,284,4.25,1206.86,514.0,120,2027-07-13
+SALE0434,MED011,Amlodipine 5mg,Cardiovascular,Central,Core Health Dist.,Aurobindo Pharma,2024-12-12,12,2024,470,6.05,2845.54,273.0,64,2026-04-10
+SALE0424,MED011,Amlodipine 5mg,Cardiovascular,East,EastCare Dist.,Cipla Ltd.,2023-11-26,11,2023,382,6.17,2357.55,324.0,55,2024-08-18
+SALE0116,MED003,Metformin 500mg,Antidiabetic,Central,Central MedStore,Alkem Laboratories,2025-07-03,7,2025,139,5.24,728.15,500.0,111,2027-05-04
+SALE0092,MED003,Metformin 500mg,Antidiabetic,South,MedSupply South,Alkem Laboratories,2023-08-31,8,2023,255,5.14,1309.97,451.0,101,2024-11-11
+SALE0718,MED018,Ciprofloxacin 500mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2024-11-18,11,2024,143,13.42,1918.49,101.0,150,2025-06-24
+SALE0798,MED020,Aspirin 75mg,Cardiovascular,Central,Central MedStore,Aurobindo Pharma,2023-08-14,8,2023,277,3.36,931.73,555.0,73,2024-04-18
+SALE0773,MED020,Aspirin 75mg,Cardiovascular,South,Apex Pharma South,Aurobindo Pharma,2023-03-12,3,2023,473,3.61,1706.62,442.0,51,2024-03-18
+SALE0074,MED002,Amoxicillin 250mg,Antibiotic,Central,Core Health Dist.,Sun Pharmaceutical,2022-08-20,8,2022,348,9.02,3138.35,170.0,134,2023-03-13
+SALE0249,MED007,Cetirizine 10mg,Antiallergic,South,Apex Pharma South,Alkem Laboratories,2025-02-15,2,2025,133,4.06,539.71,568.0,129,2025-08-30
+SALE0253,MED007,Cetirizine 10mg,Antiallergic,South,Apex Pharma South,Alkem Laboratories,2024-05-18,5,2024,236,3.86,909.99,402.0,129,2025-07-31
+SALE0640,MED016,Clopidogrel 75mg,Cardiovascular,Central,Heartland Pharma,Aurobindo Pharma,2021-08-18,8,2021,115,18.33,2108.27,184.0,138,2022-12-04
+SALE0575,MED015,Ranitidine 150mg,Gastro,South,Apex Pharma South,Alkem Laboratories,2023-05-14,5,2023,180,4.77,859.17,205.0,63,2024-09-05
+SALE0201,MED006,Azithromycin 500mg,Antibiotic,North,MedCare Pharma,Alkem Laboratories,2020-05-05,5,2020,136,15.16,2061.16,449.0,131,2022-02-08
+SALE0614,MED016,Clopidogrel 75mg,Cardiovascular,South,MedSupply South,Sun Pharmaceutical,2023-10-17,10,2023,368,19.28,7094.71,117.0,64,2025-07-01
+SALE0405,MED011,Amlodipine 5mg,Cardiovascular,North,PharmaLink North,Dr. Reddy's Lab,2022-03-29,3,2022,483,5.9,2852.0,583.0,92,2022-10-22
+SALE0662,MED017,Salbutamol Inhaler,Respiratory,East,Eastern MedNet,Alkem Laboratories,2021-09-21,9,2021,99,22.12,2190.01,109.0,86,2022-06-03
+SALE0203,MED006,Azithromycin 500mg,Antibiotic,North,MedCare Pharma,Alkem Laboratories,2021-09-29,9,2021,178,14.9,2651.78,103.0,131,2022-12-31
+SALE0573,MED015,Ranitidine 150mg,Gastro,South,Apex Pharma South,Alkem Laboratories,2024-09-10,9,2024,263,4.39,1153.58,214.0,63,2026-02-23
+SALE0493,MED013,Glimepiride 2mg,Antidiabetic,South,SouthMed Traders,Alkem Laboratories,2021-05-09,5,2021,299,8.63,2579.5,482.0,100,2022-09-16
+SALE0699,MED018,Ciprofloxacin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2023-03-07,3,2023,126,13.95,1757.32,502.0,123,2025-01-08
+SALE0134,MED004,Atorvastatin 10mg,Cardiovascular,South,MedSupply South,Dr. Reddy's Lab,2024-08-13,8,2024,386,12.6,4864.22,430.0,106,2025-03-18
+SALE0741,MED019,Vitamin D3 60K IU,Supplement,East,Eastern MedNet,Lupin Limited,2021-05-08,5,2021,391,8.83,3454.13,28.0,111,2021-11-16
+SALE0514,MED013,Glimepiride 2mg,Antidiabetic,Central,Core Health Dist.,Alkem Laboratories,2021-12-20,12,2021,400,8.03,3210.87,244.0,95,2022-07-08
+SALE0702,MED018,Ciprofloxacin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2022-07-30,7,2022,223,13.26,2956.94,227.0,123,2024-07-14
+SALE0088,MED003,Metformin 500mg,Antidiabetic,North,MedCare Pharma,Alkem Laboratories,2025-06-22,6,2025,154,5.19,799.65,418.0,110,2026-11-28
+SALE0269,MED007,Cetirizine 10mg,Antiallergic,West,Sunset Healthcare,Lupin Limited,2021-07-17,7,2021,281,3.83,1075.56,305.0,59,2022-09-25
+SALE0409,MED011,Amlodipine 5mg,Cardiovascular,South,MedSupply South,Alkem Laboratories,2020-05-30,5,2020,260,6.29,1635.53,107.0,103,2021-03-17
+SALE0562,MED015,Ranitidine 150mg,Gastro,North,MedCare Pharma,Cipla Ltd.,2023-11-11,11,2023,249,4.49,1117.76,112.0,112,2025-02-24
+SALE0795,MED020,Aspirin 75mg,Cardiovascular,Central,Central MedStore,Aurobindo Pharma,2025-02-02,2,2025,133,3.5,465.78,209.0,73,
+SALE0686,MED018,Ciprofloxacin 500mg,Antibiotic,North,PharmaLink North,Sun Pharmaceutical,2021-07-28,7,2021,226,13.89,3139.5,599.0,83,2022-06-22
+SALE0488,MED013,Glimepiride 2mg,Antidiabetic,North,MedCare Pharma,Aurobindo Pharma,2024-03-05,3,2024,397,8.05,3196.37,117.0,55,2026-01-31
+SALE0085,MED003,Metformin 500mg,Antidiabetic,North,MedCare Pharma,Alkem Laboratories,2024-07-27,7,2024,218,5.16,1124.05,231.0,110,2026-03-29
+SALE0345,MED009,Pantoprazole 40mg,Gastro,West,Mumbai Med Dist.,Dr. Reddy's Lab,2024-03-18,3,2024,151,7.62,1150.82,572.0,98,2025-01-28
+SALE0136,MED004,Atorvastatin 10mg,Cardiovascular,South,MedSupply South,Dr. Reddy's Lab,2020-01-05,1,2020,650,12.35,8029.35,75.0,106,2021-01-11
+SALE0152,MED004,Atorvastatin 10mg,Cardiovascular,West,Mumbai Med Dist.,Aurobindo Pharma,2025-06-21,6,2025,245,11.86,2906.89,314.0,111,2026-08-07
+SALE0404,MED011,Amlodipine 5mg,Cardiovascular,North,PharmaLink North,Dr. Reddy's Lab,2023-08-27,8,2023,226,6.27,1418.01,393.0,92,2024-06-18
+SALE0297,MED008,Losartan 50mg,Cardiovascular,East,EastCare Dist.,Aurobindo Pharma,2022-03-08,3,2022,291,8.9,2590.88,536.0,121,2023-12-09
+SALE0443,MED012,Doxycycline 100mg,Antibiotic,North,MedCare Pharma,Sun Pharmaceutical,2025-10-12,10,2025,440,11.69,5143.03,397.0,141,2027-07-19
+SALE0695,MED018,Ciprofloxacin 500mg,Antibiotic,South,Apex Pharma South,Dr. Reddy's Lab,2024-08-25,8,2024,248,13.77,3416.07,510.0,108,2026-06-26
+SALE0093,MED003,Metformin 500mg,Antidiabetic,South,MedSupply South,Alkem Laboratories,2020-12-01,12,2020,384,5.22,2004.67,378.0,101,2022-01-14
+SALE0733,MED019,Vitamin D3 60K IU,Supplement,South,Apex Pharma South,Dr. Reddy's Lab,2022-01-01,1,2022,412,8.75,3603.64,295.0,137,
+SALE0590,MED015,Ranitidine 150mg,Gastro,West,Mumbai Med Dist.,Lupin Limited,2023-10-15,10,2023,371,4.83,1791.16,370.0,66,2025-08-26
+SALE0659,MED017,Salbutamol Inhaler,Respiratory,East,Eastern MedNet,Alkem Laboratories,2020-12-03,12,2020,180,23.53,4234.79,,86,2022-11-29
+SALE0457,MED012,Doxycycline 100mg,Antibiotic,East,Eastern MedNet,Alkem Laboratories,2024-12-07,12,2024,425,11.34,4820.97,175.0,71,2026-07-31
+SALE0403,MED011,Amlodipine 5mg,Cardiovascular,North,PharmaLink North,Dr. Reddy's Lab,2024-06-19,6,2024,192,6.22,1194.03,522.0,92,2025-08-21
+SALE0052,MED002,Amoxicillin 250mg,Antibiotic,South,MedSupply South,Alkem Laboratories,2025-06-24,6,2025,211,9.05,1910.15,114.0,117,2027-02-27
+SALE0157,MED004,Atorvastatin 10mg,Cardiovascular,Central,Core Health Dist.,Lupin Limited,2021-08-09,8,2021,182,12.09,2201.28,281.0,105,2022-02-14
+SALE0793,MED020,Aspirin 75mg,Cardiovascular,Central,Central MedStore,Aurobindo Pharma,2023-11-25,11,2023,347,3.42,1187.21,587.0,73,2024-11-03
+SALE0515,MED013,Glimepiride 2mg,Antidiabetic,Central,Core Health Dist.,Alkem Laboratories,2025-11-26,11,2025,330,8.75,2887.84,226.0,95,2026-10-05
+SALE0335,MED009,Pantoprazole 40mg,Gastro,South,SouthMed Traders,Aurobindo Pharma,2021-09-19,9,2021,328,7.58,2486.01,445.0,131,2023-07-13
+SALE0154,MED004,Atorvastatin 10mg,Cardiovascular,Central,Core Health Dist.,Lupin Limited,2023-05-11,5,2023,79,12.77,1008.61,320.0,105,2024-11-08
+SALE0579,MED015,Ranitidine 150mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2020-08-07,8,2020,372,4.8,1787.23,,133,2022-06-01
+SALE0553,MED014,Montelukast 10mg,Antiallergic,Central,Heartland Pharma,Lupin Limited,2023-05-26,5,2023,200,14.69,2937.54,120.0,93,2024-07-12
+SALE0327,MED009,Pantoprazole 40mg,Gastro,North,PharmaLink North,Sun Pharmaceutical,2025-04-01,4,2025,188,7.21,1355.38,186.0,102,2027-01-10
+SALE0043,MED002,Amoxicillin 250mg,Antibiotic,North,PharmaLink North,Cipla Ltd.,2024-07-11,7,2024,151,8.81,1330.46,60.0,57,2025-03-31
+SALE0537,MED014,Montelukast 10mg,Antiallergic,East,EastCare Dist.,Alkem Laboratories,2024-05-06,5,2024,156,14.53,2266.01,211.0,119,2026-02-01
+SALE0313,MED008,Losartan 50mg,Cardiovascular,Central,,Sun Pharmaceutical,2023-05-07,5,2023,215,9.75,2095.93,315.0,85,2024-06-02
+SALE0056,MED002,Amoxicillin 250mg,Antibiotic,South,MedSupply South,Alkem Laboratories,2024-10-26,10,2024,134,8.63,1156.63,60.0,117,2026-04-25
+SALE0392,MED010,Ibuprofen 400mg,Analgesic,West,WestPharma Corp.,Cipla Ltd.,2023-01-02,1,2023,220,4.32,950.23,177.0,52,2024-08-02
+SALE0012,MED001,Paracetamol 500mg,Analgesic,South,SouthMed Traders,Sun Pharmaceutical,2023-08-21,8,2023,465,2.43,1131.0,52.0,62,2025-01-05
+SALE0617,MED016,Clopidogrel 75mg,Cardiovascular,East,EastCare Dist.,Lupin Limited,2025-07-06,7,2025,189,19.79,3740.04,71.0,146,2027-06-05
+SALE0233,MED006,Azithromycin 500mg,Antibiotic,Central,Central MedStore,Cipla Ltd.,2021-02-18,2,2021,477,16.12,7690.57,559.0,150,2021-09-24
+SALE0124,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2020-05-13,5,2020,169,12.13,2050.07,484.0,88,2021-01-20
+SALE0427,MED011,Amlodipine 5mg,Cardiovascular,West,Sunset Healthcare,Sun Pharmaceutical,2025-06-16,6,2025,345,6.36,2192.71,197.0,90,2026-06-01
+SALE0445,MED012,Doxycycline 100mg,Antibiotic,North,MedCare Pharma,Sun Pharmaceutical,2024-01-07,1,2024,191,11.09,2117.32,459.0,141,2025-02-06
+SALE0357,MED009,Pantoprazole 40mg,Gastro,Central,Core Health Dist.,Cipla Ltd.,2023-07-29,7,2023,352,7.24,2547.39,405.0,79,2024-07-31
+SALE0343,MED009,Pantoprazole 40mg,Gastro,East,Bengal Pharma Hub,Aurobindo Pharma,2020-09-18,9,2020,406,7.83,3177.33,90.0,140,2022-07-13
+SALE0058,MED002,Amoxicillin 250mg,Antibiotic,East,EastCare Dist.,Alkem Laboratories,2022-08-27,8,2022,185,9.02,1669.06,442.0,81,2023-03-20
+SALE0081,MED003,Metformin 500mg,Antidiabetic,North,MedCare Pharma,Alkem Laboratories,2025-01-17,1,2025,331,5.38,1779.7,303.0,110,2026-12-31
+SALE0391,MED010,Ibuprofen 400mg,Analgesic,West,WestPharma Corp.,Cipla Ltd.,2020-12-17,12,2020,725,4.33,3135.76,95.0,52,2021-09-07
+SALE0661,MED017,Salbutamol Inhaler,Respiratory,East,Eastern MedNet,Alkem Laboratories,2021-03-01,3,2021,208,22.96,4774.88,465.0,86,2021-11-09
+SALE0683,MED018,Ciprofloxacin 500mg,Antibiotic,North,PharmaLink North,Sun Pharmaceutical,2025-04-17,4,2025,433,13.61,5895.22,248.0,83,2026-08-07
+SALE0787,MED020,Aspirin 75mg,Cardiovascular,West,WestPharma Corp.,Cipla Ltd.,2024-06-09,6,2024,144,3.34,480.92,506.0,111,2025-05-13
+SALE0658,MED017,Salbutamol Inhaler,Respiratory,East,Eastern MedNet,Alkem Laboratories,2025-06-16,6,2025,89,22.84,2032.84,348.0,86,2027-05-23
+SALE0610,MED016,Clopidogrel 75mg,Cardiovascular,South,MedSupply South,Sun Pharmaceutical,2024-08-31,8,2024,339,19.03,6451.27,468.0,64,2025-08-31
+SALE0098,MED003,Metformin 500mg,Antidiabetic,East,EastCare Dist.,Cipla Ltd.,2022-03-23,3,2022,143,5.37,768.18,268.0,63,2023-01-01
+SALE0745,MED019,Vitamin D3 60K IU,Supplement,West,Mumbai Med Dist.,Cipla Ltd.,2022-01-06,1,2022,434,9.07,3935.64,254.0,107,2022-10-15
+SALE0500,MED013,Glimepiride 2mg,Antidiabetic,East,Bengal Pharma Hub,Dr. Reddy's Lab,2020-11-03,11,2020,159,8.15,1295.23,474.0,121,2021-09-10
+SALE0178,MED005,Omeprazole 20mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2021-01-10,1,2021,504,6.89,3475.01,41.0,119,2021-08-29
+SALE0495,MED013,Glimepiride 2mg,Antidiabetic,South,SouthMed Traders,Alkem Laboratories,2022-05-30,5,2022,195,8.58,1672.59,384.0,100,2024-01-05
+SALE0723,MED019,Vitamin D3 60K IU,Supplement,North,MedCare Pharma,Lupin Limited,2023-12-17,12,2023,592,9.08,5373.86,550.0,150,2024-06-29
+SALE0767,MED020,Aspirin 75mg,Cardiovascular,North,MedCare Pharma,Dr. Reddy's Lab,2024-12-14,12,2024,340,3.42,1161.42,330.0,117,2025-06-22
+SALE0223,MED006,Azithromycin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2022-02-10,2,2022,330,15.6,5148.7,83.0,82,2023-11-13
+SALE0583,MED015,Ranitidine 150mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2022-01-08,1,2022,538,4.52,2433.38,201.0,133,2023-05-23
+SALE0410,MED011,Amlodipine 5mg,Cardiovascular,South,MedSupply South,Alkem Laboratories,2022-10-13,10,2022,464,5.9,2735.96,65.0,103,2024-05-24
+SALE0687,MED018,Ciprofloxacin 500mg,Antibiotic,North,PharmaLink North,Sun Pharmaceutical,2025-06-03,6,2025,184,14.16,2605.59,257.0,83,2026-02-02
+SALE0095,MED003,Metformin 500mg,Antidiabetic,South,MedSupply South,Alkem Laboratories,2022-03-27,3,2022,115,5.06,582.36,504.0,101,2023-01-18
+SALE0696,MED018,Ciprofloxacin 500mg,Antibiotic,South,Apex Pharma South,Dr. Reddy's Lab,2022-05-13,5,2022,295,14.26,4206.71,42.0,108,2023-07-16
+SALE0796,MED020,Aspirin 75mg,Cardiovascular,Central,Central MedStore,Aurobindo Pharma,2024-01-31,1,2024,677,3.44,2327.01,84.0,73,2025-08-29
+SALE0239,MED006,Azithromycin 500mg,Antibiotic,Central,Central MedStore,Cipla Ltd.,2024-04-13,4,2024,324,16.33,5290.07,224.0,150,2025-02-28
+SALE0256,MED007,Cetirizine 10mg,Antiallergic,South,Apex Pharma South,Alkem Laboratories,2025-05-14,5,2025,313,3.76,1176.13,488.0,129,2025-12-17
+SALE0597,MED015,Ranitidine 150mg,Gastro,Central,Central MedStore,Lupin Limited,2025-11-01,11,2025,299,4.69,1403.01,448.0,96,2026-08-15
+SALE0794,MED020,Aspirin 75mg,Cardiovascular,Central,Central MedStore,Aurobindo Pharma,2020-10-09,10,2020,319,3.43,1093.69,289.0,73,2022-04-17
+SALE0272,MED007,Cetirizine 10mg,Antiallergic,West,Sunset Healthcare,Lupin Limited,2022-03-30,3,2022,138,3.73,515.28,196.0,59,2023-12-25
+SALE0142,MED004,Atorvastatin 10mg,Cardiovascular,East,Eastern MedNet,Cipla Ltd.,2022-09-25,9,2022,305,12.26,3737.97,540.0,129,2023-08-10
+SALE0160,MED004,Atorvastatin 10mg,Cardiovascular,Central,Core Health Dist.,Lupin Limited,2022-03-26,3,2022,337,11.91,4014.43,410.0,105,2023-09-24
+SALE0365,MED010,Ibuprofen 400mg,Analgesic,North,Northern Health Dist.,Lupin Limited,2024-06-12,6,2024,181,4.32,781.14,409.0,118,2026-03-31
+SALE0472,MED012,Doxycycline 100mg,Antibiotic,West,WestPharma Corp.,Aurobindo Pharma,2021-05-04,5,2021,97,11.43,1108.29,187.0,58,2023-03-23
+SALE0039,MED001,Paracetamol 500mg,Analgesic,Central,Heartland Pharma,Dr. Reddy's Lab,2024-09-28,9,2024,485,2.62,1272.57,589.0,109,2026-08-07
+SALE0097,MED003,Metformin 500mg,Antidiabetic,East,EastCare Dist.,Cipla Ltd.,2020-04-15,4,2020,240,5.41,1298.92,,63,2021-11-22
+SALE0159,MED004,Atorvastatin 10mg,Cardiovascular,Central,Core Health Dist.,Lupin Limited,2023-05-10,5,2023,430,12.64,5433.48,487.0,105,2024-09-10
+SALE0586,MED015,Ranitidine 150mg,Gastro,West,Mumbai Med Dist.,Lupin Limited,2020-01-20,1,2020,156,4.71,734.15,34.0,66,2021-06-12
+SALE0585,MED015,Ranitidine 150mg,Gastro,West,Mumbai Med Dist.,Lupin Limited,2024-11-11,11,2024,494,4.57,2256.27,508.0,66,2026-06-06
+SALE0570,MED015,Ranitidine 150mg,Gastro,South,Apex Pharma South,Alkem Laboratories,2022-12-05,12,2022,660,4.78,3155.12,325.0,63,2023-12-12
+SALE0524,MED014,Montelukast 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2023-08-01,8,2023,165,15.38,2537.82,363.0,72,2025-04-29
+SALE0567,MED015,Ranitidine 150mg,Gastro,North,MedCare Pharma,Cipla Ltd.,2024-03-22,3,2024,273,4.47,1220.41,329.0,112,2026-03-05
+SALE0283,MED008,Losartan 50mg,Cardiovascular,North,MedCare Pharma,Cipla Ltd.,2025-12-25,12,2025,206,8.99,1852.32,177.0,140,2026-12-15
+SALE0023,MED001,Paracetamol 500mg,Analgesic,East,EastCare Dist.,Lupin Limited,2023-08-20,8,2023,240,2.61,625.75,334.0,64,2024-10-18
+SALE0725,MED019,Vitamin D3 60K IU,Supplement,North,MedCare Pharma,Lupin Limited,2023-11-24,11,2023,257,9.42,2420.11,485.0,150,2025-07-09
+SALE0713,MED018,Ciprofloxacin 500mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2025-05-30,5,2025,153,13.88,2122.99,279.0,150,2026-10-06
+SALE0228,MED006,Azithromycin 500mg,Antibiotic,West,WestPharma Corp.,Alkem Laboratories,2021-09-07,9,2021,202,15.86,3202.76,378.0,106,
+SALE0308,MED008,Losartan 50mg,Cardiovascular,West,Sunset Healthcare,Alkem Laboratories,2024-12-11,12,2024,352,9.22,3245.11,228.0,130,
+SALE0007,MED001,Paracetamol 500mg,Analgesic,North,PharmaLink North,Lupin Limited,2025-02-24,2,2025,381,2.61,992.72,100.0,53,2026-06-19
+SALE0310,MED008,Losartan 50mg,Cardiovascular,West,Sunset Healthcare,Alkem Laboratories,2025-10-25,10,2025,211,9.76,2060.05,509.0,130,2027-10-13
+SALE0139,MED004,Atorvastatin 10mg,Cardiovascular,East,Eastern MedNet,Cipla Ltd.,2021-10-10,10,2021,264,12.46,3290.71,115.0,129,2022-11-24
+SALE0531,MED014,Montelukast 10mg,Antiallergic,South,SouthMed Traders,Lupin Limited,2025-05-31,5,2025,317,15.35,4866.07,188.0,87,2027-02-14
+SALE0017,MED001,Paracetamol 500mg,Analgesic,East,EastCare Dist.,Lupin Limited,2021-09-18,9,2021,327,2.55,832.25,85.0,64,2023-04-15
+SALE0611,MED016,Clopidogrel 75mg,Cardiovascular,South,MedSupply South,Sun Pharmaceutical,2024-04-04,4,2024,422,18.01,7599.99,153.0,64,2026-02-07
+SALE0292,MED008,Losartan 50mg,Cardiovascular,South,Apex Pharma South,Sun Pharmaceutical,2022-02-16,2,2022,507,9.76,4948.95,,147,2024-01-07
+SALE0036,MED001,Paracetamol 500mg,Analgesic,Central,Heartland Pharma,Dr. Reddy's Lab,2021-02-05,2,2021,159,2.51,399.11,35.0,109,2021-11-07
+SALE0001,MED001,Paracetamol 500mg,Analgesic,North,PharmaLink North,Lupin Limited,2023-01-31,1,2023,260,2.56,665.37,578.0,53,2023-10-27
+SALE0407,MED011,Amlodipine 5mg,Cardiovascular,North,PharmaLink North,Dr. Reddy's Lab,2025-08-07,8,2025,153,5.94,909.22,177.0,92,2027-04-12
+SALE0459,MED012,Doxycycline 100mg,Antibiotic,East,Eastern MedNet,Alkem Laboratories,2023-12-10,12,2023,413,10.8,4459.0,303.0,71,2024-09-01
+SALE0464,MED012,Doxycycline 100mg,Antibiotic,East,Eastern MedNet,Alkem Laboratories,2024-09-19,9,2024,263,10.83,2849.21,502.0,71,2025-05-31
+SALE0369,MED010,Ibuprofen 400mg,Analgesic,South,SouthMed Traders,Cipla Ltd.,2024-09-06,9,2024,194,4.13,800.94,408.0,120,2025-11-11
+SALE0261,MED007,Cetirizine 10mg,Antiallergic,East,Bengal Pharma Hub,Sun Pharmaceutical,2025-10-27,10,2025,264,3.99,1052.98,100.0,55,2027-07-09
+SALE0724,MED019,Vitamin D3 60K IU,Supplement,North,MedCare Pharma,Lupin Limited,2020-10-08,10,2020,148,9.2,1362.12,592.0,150,2022-03-28
+SALE0385,MED010,Ibuprofen 400mg,Analgesic,West,WestPharma Corp.,Cipla Ltd.,2022-04-28,4,2022,308,4.33,1335.08,427.0,52,2023-01-11
+SALE0220,MED006,Azithromycin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2020-08-18,8,2020,238,15.3,3642.41,482.0,82,2021-03-24
+SALE0559,MED014,Montelukast 10mg,Antiallergic,Central,Heartland Pharma,Lupin Limited,2020-05-15,5,2020,232,14.49,3362.78,,93,2021-08-18
+SALE0577,MED015,Ranitidine 150mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2020-12-31,12,2020,280,4.71,1319.45,334.0,133,2022-09-02
+SALE0247,MED007,Cetirizine 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2022-06-02,6,2022,143,3.99,570.37,,65,2024-02-05
+SALE0624,MED016,Clopidogrel 75mg,Cardiovascular,East,EastCare Dist.,Lupin Limited,2025-01-27,1,2025,172,19.2,3302.46,22.0,146,2026-07-10
+SALE0332,MED009,Pantoprazole 40mg,Gastro,South,SouthMed Traders,Aurobindo Pharma,2022-12-07,12,2022,573,7.3,4184.18,141.0,131,2024-09-23
+SALE0441,MED012,Doxycycline 100mg,Antibiotic,North,MedCare Pharma,Sun Pharmaceutical,2023-08-12,8,2023,212,11.4,2416.25,521.0,141,2024-07-02
+SALE0649,MED017,Salbutamol Inhaler,Respiratory,South,SouthMed Traders,Sun Pharmaceutical,2022-11-10,11,2022,114,22.97,2618.79,178.0,124,2023-06-18
+SALE0423,MED011,Amlodipine 5mg,Cardiovascular,East,EastCare Dist.,Cipla Ltd.,2025-12-01,12,2025,553,6.03,3335.73,421.0,55,2026-09-23
+SALE0381,MED010,Ibuprofen 400mg,Analgesic,East,Eastern MedNet,Cipla Ltd.,2021-01-17,1,2021,379,4.22,1600.19,77.0,118,2021-07-25
+SALE0333,MED009,Pantoprazole 40mg,Gastro,South,SouthMed Traders,Aurobindo Pharma,2023-06-10,6,2023,139,7.5,1042.76,338.0,131,2024-04-05
+SALE0735,MED019,Vitamin D3 60K IU,Supplement,South,Apex Pharma South,Dr. Reddy's Lab,2022-04-26,4,2022,172,8.77,1509.25,384.0,137,2023-03-31
+SALE0323,MED009,Pantoprazole 40mg,Gastro,North,PharmaLink North,Sun Pharmaceutical,2020-06-01,6,2020,146,7.75,1131.97,57.0,102,2022-01-08
+SALE0361,MED010,Ibuprofen 400mg,Analgesic,North,Northern Health Dist.,Lupin Limited,2022-02-19,2,2022,137,4.27,585.39,60.0,118,2022-10-31
+SALE0454,MED012,Doxycycline 100mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2024-09-25,9,2024,349,10.72,3741.05,412.0,75,2025-06-23
+SALE0615,MED016,Clopidogrel 75mg,Cardiovascular,South,MedSupply South,Sun Pharmaceutical,2022-10-15,10,2022,324,19.23,6231.56,414.0,64,
+SALE0547,MED014,Montelukast 10mg,Antiallergic,West,Sunset Healthcare,Sun Pharmaceutical,2025-02-19,2,2025,141,14.88,2098.21,555.0,126,2026-10-21
+SALE0162,MED005,Omeprazole 20mg,Gastro,North,PharmaLink North,Cipla Ltd.,2020-07-19,7,2020,360,7.03,2529.48,313.0,139,2021-09-07
+SALE0674,MED017,Salbutamol Inhaler,Respiratory,Central,Core Health Dist.,Cipla Ltd.,2020-10-26,10,2020,265,21.94,5813.85,222.0,74,2022-09-04
+SALE0346,MED009,Pantoprazole 40mg,Gastro,West,Mumbai Med Dist.,Dr. Reddy's Lab,2023-11-25,11,2023,167,7.53,1257.17,561.0,98,2024-09-30
+SALE0517,MED013,Glimepiride 2mg,Antidiabetic,Central,Core Health Dist.,Alkem Laboratories,2020-03-30,3,2020,181,8.75,1583.83,133.0,95,2022-03-18
+SALE0412,MED011,Amlodipine 5mg,Cardiovascular,South,MedSupply South,Alkem Laboratories,2025-10-25,10,2025,397,6.15,2439.92,476.0,103,2027-05-11
+SALE0564,MED015,Ranitidine 150mg,GASTRO,North,MedCare Pharma,Cipla Ltd.,2022-07-11,7,2022,314,4.67,1466.3,545.0,112,2023-01-27
+SALE0185,MED005,Omeprazole 20mg,Gastro,West,Sunset Healthcare,Aurobindo Pharma,2025-01-25,1,2025,412,6.88,2833.85,553.0,63,2026-05-28
+SALE0171,MED005,Omeprazole 20mg,Gastro,South,SouthMed Traders,Dr. Reddy's Lab,2022-06-25,6,2022,284,7.02,1993.74,329.0,51,2024-02-13
+SALE0107,MED003,Metformin 500mg,Antidiabetic,West,Mumbai Med Dist.,Lupin Limited,2022-02-21,2,2022,153,5.15,788.16,588.0,113,2023-04-23
+SALE0438,MED011,Amlodipine 5mg,Cardiovascular,Central,Core Health Dist.,Aurobindo Pharma,2023-12-07,12,2023,475,6.12,2908.73,351.0,64,2025-03-30
+SALE0682,MED018,Ciprofloxacin 500mg,Antibiotic,North,PharmaLink North,Sun Pharmaceutical,2024-07-17,7,2024,408,14.36,5859.17,584.0,83,2025-10-06
+SALE0720,MED018,Ciprofloxacin 500mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2025-07-17,7,2025,208,14.28,2971.03,550.0,150,2026-11-01
+SALE0470,MED012,Doxycycline 100mg,ANTIBIOTIC,West,WestPharma Corp.,Aurobindo Pharma,2024-11-26,11,2024,670,10.91,7307.87,270.0,58,2025-08-21
+SALE0691,MED018,Ciprofloxacin 500mg,Antibiotic,South,Apex Pharma South,Dr. Reddy's Lab,2020-11-14,11,2020,393,14.45,5679.75,248.0,108,2022-10-23
+SALE0367,MED010,Ibuprofen 400mg,Analgesic,North,Northern Health Dist.,Lupin Limited,2025-03-23,3,2025,168,4.29,721.29,347.0,118,2026-04-15
+SALE0591,MED015,Ranitidine 150mg,Gastro,West,Mumbai Med Dist.,Lupin Limited,2024-01-11,1,2024,550,4.81,2643.37,433.0,66,2024-07-28
+SALE0654,MED017,Salbutamol Inhaler,Respiratory,South,SouthMed Traders,Sun Pharmaceutical,2024-01-17,1,2024,288,23.07,6643.72,563.0,124,2025-11-13
+SALE0109,MED003,Metformin 500mg,Antidiabetic,West,Mumbai Med Dist.,Lupin Limited,2023-04-20,4,2023,184,5.07,932.24,397.0,113,2025-02-12
+SALE0778,MED020,Aspirin 75mg,Cardiovascular,East,EastCare Dist.,Alkem Laboratories,2024-09-17,9,2024,259,3.5,906.35,400.0,106,2026-07-03
+SALE0750,MED019,Vitamin D3 60K IU,Supplement,West,Mumbai Med Dist.,Cipla Ltd.,2025-05-05,5,2025,300,9.22,2766.04,286.0,107,2026-11-05
+SALE0780,MED020,Aspirin 75mg,Cardiovascular,East,EastCare Dist.,Alkem Laboratories,2022-12-27,12,2022,665,3.52,2337.55,205.0,106,
+SALE0184,MED005,Omeprazole 20mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2024-09-20,9,2024,280,6.5,1820.9,479.0,119,2026-03-24
+SALE0641,MED017,Salbutamol Inhaler,Respiratory,North,PharmaLink North,Cipla Ltd.,2020-09-11,9,2020,454,21.83,9912.64,574.0,68,2021-04-12
+SALE0584,MED015,Ranitidine 150mg,Gastro,East,Eastern MedNet,Cipla Ltd.,2020-08-25,8,2020,85,4.47,379.64,192.0,133,2021-08-02
+SALE0255,MED007,Cetirizine 10mg,Antiallergic,South,Apex Pharma South,Alkem Laboratories,2021-06-30,6,2021,91,3.84,349.17,199.0,129,2023-04-16
+SALE0673,MED017,Salbutamol Inhaler,Respiratory,Central,Core Health Dist.,Cipla Ltd.,2021-04-14,4,2021,184,22.65,4167.86,75.0,74,2023-01-26
+SALE0800,MED020,Aspirin 75mg,Cardiovascular,Central,Central MedStore,Aurobindo Pharma,2022-02-23,2,2022,146,3.55,518.24,417.0,73,2024-01-05
+SALE0198,MED005,Omeprazole 20mg,Gastro,Central,Core Health Dist.,Dr. Reddy's Lab,2022-07-15,7,2022,290,7.12,2065.58,590.0,58,2023-02-06
+SALE0195,MED005,Omeprazole 20mg,Gastro,Central,Core Health Dist.,Dr. Reddy's Lab,2023-12-19,12,2023,724,6.75,4885.26,72.0,58,2025-04-06
+SALE0395,MED010,Ibuprofen 400mg,Analgesic,Central,Heartland Pharma,Cipla Ltd.,2024-07-29,7,2024,98,4.14,405.59,115.0,63,2025-12-23
+SALE0545,MED014,Montelukast 10mg,ANTIALLERGIC,West,Sunset Healthcare,Sun Pharmaceutical,2022-11-22,11,2022,367,15.31,5618.34,88.0,126,2023-08-18
+SALE0237,MED006,Azithromycin 500mg,Antibiotic,Central,Central MedStore,Cipla Ltd.,2025-01-12,1,2025,288,15.3,4407.2,500.0,150,
+SALE0743,MED019,Vitamin D3 60K IU,Supplement,East,Eastern MedNet,Lupin Limited,2022-12-12,12,2022,280,9.41,2635.55,371.0,111,2024-06-18
+SALE0104,MED003,Metformin 500mg,Antidiabetic,East,EastCare Dist.,Cipla Ltd.,2020-12-20,12,2020,390,5.07,1976.06,495.0,63,2022-07-11
+SALE0100,MED003,Metformin 500mg,Antidiabetic,East,EastCare Dist.,Cipla Ltd.,2023-11-23,11,2023,433,5.13,2222.46,538.0,63,2025-05-05
+SALE0532,MED014,Montelukast 10mg,Antiallergic,South,SouthMed Traders,Lupin Limited,2021-10-05,10,2021,106,14.27,1512.32,214.0,87,2023-05-27
+SALE0222,MED006,Azithromycin 500mg,Antibiotic,East,EastCare Dist.,Sun Pharmaceutical,2024-04-23,4,2024,312,16.31,5088.28,62.0,82,2026-01-23
+SALE0080,MED002,Amoxicillin 250mg,Antibiotic,Central,Core Health Dist.,Sun Pharmaceutical,2024-12-17,12,2024,651,9.09,5919.55,456.0,134,2026-09-14
+SALE0312,MED008,Losartan 50mg,Cardiovascular,West,Sunset Healthcare,Alkem Laboratories,2023-12-22,12,2023,692,9.51,6577.78,290.0,130,2025-10-27
+SALE0790,MED020,Aspirin 75mg,Cardiovascular,West,WestPharma Corp.,Cipla Ltd.,2021-05-30,5,2021,264,3.67,968.51,375.0,111,2023-02-18
+SALE0752,MED019,Vitamin D3 60K IU,Supplement,West,Mumbai Med Dist.,Cipla Ltd.,2024-08-13,8,2024,129,9.16,1181.85,223.0,107,2025-08-06
+SALE0042,MED002,Amoxicillin 250mg,Antibiotic,North,PharmaLink North,Cipla Ltd.,2020-08-20,8,2020,254,8.48,2152.67,89.0,57,2021-10-14
+SALE0542,MED014,Montelukast 10mg,Antiallergic,East,EastCare Dist.,Alkem Laboratories,2020-05-22,5,2020,312,14.72,4594.11,170.0,119,2021-03-21
+SALE0273,MED007,Cetirizine 10mg,Antiallergic,Central,Central MedStore,Alkem Laboratories,2023-11-24,11,2023,458,3.92,1793.73,327.0,90,2024-10-30
+SALE0632,MED016,Clopidogrel 75mg,Cardiovascular,West,Mumbai Med Dist.,Alkem Laboratories,2024-05-05,5,2024,385,19.62,7554.97,536.0,87,2025-11-29
+SALE0060,MED002,Amoxicillin 250mg,Antibiotic,East,EastCare Dist.,Alkem Laboratories,2022-12-28,12,2022,282,8.41,2370.8,59.0,81,2024-10-19
+SALE0726,MED019,Vitamin D3 60K IU,Supplement,North,MedCare Pharma,Lupin Limited,2020-01-20,1,2020,263,9.01,2368.48,592.0,150,2020-09-30
+SALE0378,MED010,Ibuprofen 400mg,Analgesic,East,Eastern MedNet,Cipla Ltd.,2021-03-14,3,2021,150,4.09,613.68,,118,2022-05-26
+SALE0426,MED011,Amlodipine 5mg,Cardiovascular,West,Sunset Healthcare,Sun Pharmaceutical,2024-05-10,5,2024,277,6.15,1702.34,453.0,90,2025-05-15
+SALE0762,MED020,Aspirin 75mg,CARDIOVASCULAR,North,MedCare Pharma,Dr. Reddy's Lab,2022-07-28,7,2022,197,3.48,685.58,149.0,117,2023-06-07
+SALE0572,MED015,Ranitidine 150mg,Gastro,South,Apex Pharma South,Alkem Laboratories,2021-07-27,7,2021,303,4.6,1393.43,322.0,63,2022-10-15
+SALE0370,MED010,Ibuprofen 400mg,Analgesic,South,SouthMed Traders,Cipla Ltd.,2025-08-07,8,2025,343,4.28,1467.23,283.0,120,2027-06-18
+SALE0063,MED002,Amoxicillin 250mg,Antibiotic,East,EastCare Dist.,Alkem Laboratories,2023-02-17,2,2023,353,8.66,3057.76,569.0,81,2024-07-20
+SALE0655,MED017,Salbutamol Inhaler,Respiratory,South,SouthMed Traders,Sun Pharmaceutical,2020-02-06,2,2020,202,22.38,4520.31,269.0,124,2020-09-13
+SALE0480,MED012,Doxycycline 100mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2020-11-15,11,2020,446,11.2,4996.22,73.0,116,2021-11-13
+SALE0082,MED003,Metformin 500mg,Antidiabetic,North,MedCare Pharma,Alkem Laboratories,2025-06-07,6,2025,300,5.17,1550.62,312.0,110,2026-08-01
+SALE0504,MED013,Glimepiride 2mg,Antidiabetic,East,Bengal Pharma Hub,Dr. Reddy's Lab,2020-05-21,5,2020,368,8.19,3012.62,322.0,121,2022-04-11
+SALE0672,MED017,Salbutamol Inhaler,Respiratory,West,Mumbai Med Dist.,Alkem Laboratories,2024-08-17,8,2024,416,21.7,9025.34,208.0,65,2025-09-27
+SALE0214,MED006,Azithromycin 500mg,Antibiotic,South,SouthMed Traders,Dr. Reddy's Lab,2020-11-18,11,2020,416,15.98,6649.12,246.0,118,2022-04-23
+SALE0014,MED001,Paracetamol 500mg,Analgesic,South,SouthMed Traders,Sun Pharmaceutical,2022-05-20,5,2022,369,2.6,957.99,489.0,62,2023-04-11
+SALE0073,MED002,Amoxicillin 250mg,Antibiotic,Central,Core Health Dist.,Sun Pharmaceutical,2020-12-13,12,2020,345,8.87,3058.88,363.0,134,2021-09-14
+SALE0736,MED019,Vitamin D3 60K IU,Supplement,South,Apex Pharma South,Dr. Reddy's Lab,2021-03-12,3,2021,188,9.16,1721.75,524.0,137,2021-09-14
+SALE0621,MED016,Clopidogrel 75mg,Cardiovascular,East,EastCare Dist.,Lupin Limited,2024-07-10,7,2024,202,18.99,3836.54,113.0,146,2025-11-13
+SALE0227,MED006,Azithromycin 500mg,Antibiotic,West,WestPharma Corp.,Alkem Laboratories,2020-09-26,9,2020,202,15.88,3207.41,310.0,106,2021-12-08
+SALE0376,MED010,Ibuprofen 400mg,Analgesic,South,SouthMed Traders,Cipla Ltd.,2020-03-05,3,2020,104,4.16,432.93,37.0,120,2022-02-25
+SALE0051,MED002,Amoxicillin 250mg,Antibiotic,South,,Alkem Laboratories,2023-02-28,2,2023,433,8.61,3729.22,290.0,117,2025-01-25
+SALE0263,MED007,Cetirizine 10mg,Antiallergic,East,Bengal Pharma Hub,Sun Pharmaceutical,2023-06-09,6,2023,273,3.87,1056.83,474.0,55,2024-11-29
+SALE0605,MED016,Clopidogrel 75mg,Cardiovascular,North,MedCare Pharma,Alkem Laboratories,2024-10-10,10,2024,404,19.56,7903.8,66.0,111,2025-04-17
+SALE0719,MED018,Ciprofloxacin 500mg,Antibiotic,Central,Heartland Pharma,Aurobindo Pharma,2024-04-23,4,2024,287,13.83,3968.92,78.0,150,
+SALE0639,MED016,Clopidogrel 75mg,Cardiovascular,Central,Heartland Pharma,Aurobindo Pharma,2023-03-17,3,2023,354,18.94,6705.81,45.0,138,2024-10-07
+SALE0539,MED014,Montelukast 10mg,Antiallergic,East,EastCare Dist.,Alkem Laboratories,2021-09-11,9,2021,470,14.11,6630.36,372.0,119,2023-05-07
+SALE0246,MED007,Cetirizine 10mg,Antiallergic,North,PharmaLink North,Aurobindo Pharma,2025-04-05,4,2025,309,4.06,1254.01,39.0,65,2026-06-21
+SALE0127,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2020-10-19,10,2020,112,12.16,1362.08,315.0,88,2022-07-10
+SALE0492,MED013,Glimepiride 2mg,Antidiabetic,South,SouthMed Traders,Alkem Laboratories,2021-03-22,3,2021,150,8.36,1253.65,341.0,100,2022-11-08
+SALE0185,MED005,Omeprazole 20mg,Gastro,West,Sunset Healthcare,Aurobindo Pharma,2025-01-25,1,2025,412,6.88,2833.85,553.0,63,2026-05-28
+SALE0122,MED004,Atorvastatin 10mg,Cardiovascular,North,Northern Health Dist.,Dr. Reddy's Lab,2022-05-14,5,2022,212,11.97,2538.65,197.0,88,2023-01-25
+SALE0532,MED014,Montelukast 10mg,Antiallergic,South,SouthMed Traders,Lupin Limited,2021-10-05,10,2021,106,14.27,1512.32,214.0,87,2023-05-27
+SALE0262,MED007,Cetirizine 10mg,Antiallergic,East,Bengal Pharma Hub,Sun Pharmaceutical,2022-01-09,1,2022,452,3.75,1692.75,355.0,55,2023-05-06
+SALE0035,MED001,Paracetamol 500mg,Analgesic,Central,Heartland Pharma,Dr. Reddy's Lab,2024-09-24,9,2024,158,2.44,385.12,97.0,109,2026-06-19
+SALE0712,MED018,Ciprofloxacin 500mg,Antibiotic,West,WestPharma Corp.,Lupin Limited,2024-09-30,9,2024,331,13.49,4465.28,426.0,111,2025-10-23
+SALE0392,MED010,Ibuprofen 400mg,Analgesic,West,WestPharma Corp.,Cipla Ltd.,2023-01-02,1,2023,220,4.32,950.23,177.0,52,2024-08-02
